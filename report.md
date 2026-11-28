@@ -1,6 +1,13 @@
-# Official-source scan, 28 November 2026 11:03 UTC
+# Official-source scan, 28 November 2026 19:16 UTC
 
-25 of 35 sources checked. 0 possible change(s). 10 source(s) unreachable.
+25 of 35 sources checked. 1 possible change(s). 10 source(s) unreachable.
+
+## Ireland: Department of Justice: press releases
+Source: https://www.gov.ie/en/department-of-justice/press-releases/
++ Statement by Minister for Mental Health Mary Butler T.D. on the death of PJ Gallagher
++ 28 November 2026;
++ Department of Health;
+- Two New Members and One Reappointment to the Board of the Abbey Theatre
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
