@@ -731,7 +731,7 @@
    "First published.",
    "Contents"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "uk-student-visa": {
   "fp": "470f844af21ee5b64631b5f8088a3cecd93a702dbfc1dc19651c3a697d4cef0a",
@@ -883,7 +883,7 @@
    "Check if you can extend your visa",
    "If you break the conditions of your visa you may not be able to come to the UK again."
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "ca-funds": {
   "fp": "a900c792ef0dcf6dbd723ea44d1512a6d5eb81c5204774d03415cd48f0302831",
@@ -1051,7 +1051,7 @@
    "Page details",
    "2026-08-28"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "ca-notices": {
   "fp": "e2926eba5282864327bcfcc9e6ffaf3133efbdcfbd5535567779005cde496c71",
@@ -1924,7 +1924,7 @@
    "Page details",
    "2026-11-27"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "us-fedreg": {
   "since": "2026-09-01",
@@ -1949,12 +1949,22 @@
    "2026-22735",
    "2026-23713"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "us-wh": {
-  "fp": "b2a5c026334220518db754f2d5d40d8f518d4d1edd8c7623bdfec86563e8acea",
+  "fp": "b282ba5aba59c5819fb03e172c2c56d5a9c2458cee1799dc37de088cbc03c2dd",
   "lines": [
    "Presidential Actions",
+   "Nominations Sent to the Senate",
+   "Presidential Actions",
+   ",",
+   "Nominations & Appointments",
+   "November 30, 2026",
+   "Nominations Sent to the Senate",
+   "Presidential Actions",
+   ",",
+   "Nominations & Appointments",
+   "November 30, 2026",
    "Thanksgiving Day, 2026",
    "Presidential Actions",
    ",",
@@ -1994,19 +2004,9 @@
    "Presidential Actions",
    ",",
    "Proclamations",
-   "November 10, 2026",
-   "Presidential Determination Concerning Wildfire Suppression Activities in the United States",
-   "Presidential Actions",
-   ",",
-   "Presidential Memoranda",
-   "November 10, 2026",
-   "Nominations and Withdrawals Sent to the Senate",
-   "Presidential Actions",
-   ",",
-   "Nominations & Appointments",
-   "November 9, 2026"
+   "November 10, 2026"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "de-funds": {
   "fp": "7a70e64f90f01ac7bc7cc0ec0cfa6b0a3d2aa0e25687e6d45dbfd0028f426876",
@@ -2054,7 +2054,7 @@
    "Mail",
    "nach oben"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "nl-amounts": {
   "fp": "2ba4d0d5de7dfe7ef66fac7a889f1feb426da501e8d0f6cad10722c5afa6737a",
@@ -2425,7 +2425,7 @@
    "All income requirements:",
    "Income requirements: independent, sustainable and sufficient income"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "ie-funds": {
   "fp": "33818f97173330a8e045f77d969e0f59af64a14ec0d5f640a3480923443b278e",
@@ -2619,7 +2619,7 @@
    "Services consulaires",
    "Dans cette section, vous trouverez des informations sur votre inscription, une naissance, comment demander une carte d'identité ..."
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "be-dofi": {
   "fp": "b068b40e5527a27db2918b311d7ab65b72b8e58cafc5a222bc21a0b971e3b9c0",
@@ -2667,7 +2667,7 @@
    "Bijlage 32 Verbintenis tot tenlasteneming (docx)",
    "14.38 KB"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "au-news": {
   "fp": "dc9bd1b7c93c3ac0dbafe5667d3257d8763546ce959ca8208e767085b19a37dc",
@@ -3467,7 +3467,7 @@
    "Here",
    "you will find our FAQs on entry and residence for third-country students."
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "dk-siri": {
   "fp": "2a351e2ef22eb5114924e27940eec6d58248ab3cb496bb20549b140f2ddce19b",
@@ -3776,7 +3776,7 @@
    "Last updated 01-10-2026 - Published by: SIRI",
    "-->"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "dk-work": {
   "fp": "d6e34326d51ac87b4f856e6aeb3cb32bafd2d9b3a1565ebd53b19645845306df",
@@ -3793,7 +3793,7 @@
    "Send link",
    "Last updated 09-09-2026 - Published by: SIRI"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "se-he": {
   "fp": "ccf691d2b22d754ca391660a3aa40c5537864561cff0f5e4b95eef3f4a465384",
@@ -4533,7 +4533,7 @@
    "New rules for researchers and doctoral students",
    "The Swedish Parliament has decided on new rules for researchers and doctoral students. The rules mean, among other things, that doctoral students with a hosting agreement can receive a residence permit for research, that it will be easier to receive a permanent residence permit, and that you can apply for another permit in Sweden in more situations."
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "jp-work": {
   "fp": "bb98290744fe5ba408a983434cef6366215de342202e459b20655b5eaee4e7b7",
@@ -4735,10 +4735,10 @@
    "正しく表示されない場合は、最新バージョンをご利用ください。",
    "ページトップ"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "kr-funds": {
-  "fp": "552b6e1d97895c42da5703e37499aca77a4c8977b01e9c51b96ea5db3318c5fd",
+  "fp": "b133f15bb4380cbefba7270e18a04178d1ea1aca19ee5de538972667a15cde7e",
   "lines": [
    "유학생 비자 발급시 재정능력 심사 완화…시간제 취업도 허용",
    "법무부, 외국인 유학생 비자제도 개선…다음달 3일부터 시행",
@@ -4760,10 +4760,9 @@
    "기존에는 유학생이 통상 학생이 할 수 있는 아르바이트 수준의 단순노무 분야에만 취업할 수 있었으나 전공 분야에 전문성을 쌓고 국내 취업을 준비하는 데 도움이 될 것으로 보인다.",
    "이 밖에 유학생이 법령에 따라 의무로 규정된 현장실습, 교육부 고시에 따른 ‘표준 현장실습학기제’에 참여하는 경우에는 시간제 취업 허가를 받지 않아도 내국인 학생과 동일한 실습 기회를 부여받게 된다.",
    "법무부는 “앞으로도 관계부처 및 대학과 지속으로 협력해 우수 유학생 유치를 지원하면서도, 유학 제도가 불법 체류·불법 취업의 통로로 악용되지 않도록 적정한 체류 관리를 통한 유학생의 질적 성장을 위해 노력하겠다”고 밝혔다.",
-   "다음 각 호의 어느 하나에 해당하는 자는 500만원 이하의 벌금에 처한다.",
-   "숙박·식사·체험 10만 원대? 1박 2일 '촌캉스'에 빠진 사람들"
+   "다음 각 호의 어느 하나에 해당하는 자는 500만원 이하의 벌금에 처한다."
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "kr-d10": {
   "fp": "dba56bcdb5143c5c510b527c8186e5ba9ad4ec1d50327ee71a9526d3f741633d",
@@ -4827,7 +4826,7 @@
    "공공누리 AI유형(출처표시)",
    "\" 조건에 따라 누구나 이용할 수 있습니다."
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "_failed": [
   "at-funds",
@@ -4838,6 +4837,7 @@
   "de-daad-news",
   "fr-campusfrance-actu",
   "fr-fees",
+  "ie-funds",
   "se-mv-news",
   "us-dos"
  ],
@@ -5016,7 +5016,7 @@
    "General",
    "Show results"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "au-news-listing": {
   "fp": "dc9fb296d6395455963ab6db2f24afe681179366884c325b3cf9fa453a03601b",
@@ -5084,7 +5084,7 @@
    "Footer content",
    "arrow_upward"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "de-aa-news": {
   "fp": "8dde0b82460792f28e98a659427fa1d4e410a792e93f588d3a5e390a2141852a",
@@ -5100,10 +5100,10 @@
    "Mail",
    "Top of page"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "ie-doj-press": {
-  "fp": "fa173aed8bdccc5996c9cdcde17b89e7718210104caf9402788c1e848b96277e",
+  "fp": "44d168ee69b94d395edb40cba974bdaaf2e1007f8b9e0357501b32541a59e452",
   "lines": [
    "Did you find what you were looking for?",
    "Find what you were looking for?",
@@ -5115,45 +5115,45 @@
    "search",
    "100 results",
    "with category",
-   "Minister Kevin “Boxer” Moran announces approval for the submission of the Midleton Flood Relief Scheme for Planning",
+   "Minister O'Brien announces completion of over 300,000 home energy upgrades with government support since 2019",
    "30 November 2026;",
-   "Office of Public Works;",
+   "Department of Climate, Energy and the Environment;",
    "Press release",
-   "Over 4,000 people set to attend the Gleneagle Arena in Killarney to receive their Irish Citizenship",
+   "Minister Collins engages with growers and sector representatives at Horticulture Industry Forum meeting",
    "30 November 2026;",
-   "Department of Justice, Home Affairs and Migration;",
+   "Department of Agriculture, Food and the Marine;",
    "Press release",
-   "Minister McConalogue to address the European Parliament's Committee on Culture and Education (CULT Committee)",
+   "Minister Canney hosts EU Formal Transport, Telecommunications and Energy Council in Brussels",
+   "30 November 2026;",
+   "Department of Transport;",
+   "Press release",
+   "Minister Lawless extends deadline for Expressions of Interest under the HEI Student Accommodation Programme",
+   "30 November 2026;",
+   "Department of Further and Higher Education, Research, Innovation and Science;",
+   "Press release",
+   "Ireland’s first-ever Major International Sports Events Policy and Strategy Framework published",
    "30 November 2026;",
    "Department of Culture, Communications and Sport;",
    "Press release",
-   "Pilot funding scheme to safeguard UNESCO World Heritage open for applications",
+   "2026 Green Flag Awards: OPW earns 14 awards for public parks and gardens and 8 Green Heritage Site Accreditation awards",
    "30 November 2026;",
-   "Department of Housing, Local Government and Heritage;",
+   "Office of Public Works;",
+   "Press release",
+   "Minister Heydon announces advance payments of approximately €178 million to over 42,500 ACRES farmers",
+   "30 November 2026;",
+   "Department of Agriculture, Food and the Marine;",
+   "Press release",
+   "OPW announce essential work to preserve Roscommon town’s Historic Courthouse",
+   "30 November 2026;",
+   "Office of Public Works;",
    "Press release",
    "Minister Calleary announces almost €13m for over 200 projects under the 2026 CLÁR programme",
    "30 November 2026;",
    "Department of Rural and Community Development and the Gaeltacht;",
    "Press release",
-   "€2 million investment supports ten women’s health research projects",
+   "Ministers launch national forum to shape the future of inclusive education for students with special educational needs",
    "30 November 2026;",
-   "Department of Health;",
-   "Press release",
-   "Minister McEntee chairs final meeting of EU Trade Ministers under Ireland’s EU Presidency",
-   "30 November 2026;",
-   "Department of Foreign Affairs and Trade;",
-   "Press release",
-   "Minister of State Richmond to attend the Foreign Affairs Council (Development) and the Global Gateway Board meeting",
-   "30 November 2026;",
-   "Department of Foreign Affairs and Trade;",
-   "Press release",
-   "Statement by Minister for Mental Health Mary Butler T.D. on the death of PJ Gallagher",
-   "28 November 2026;",
-   "Department of Health;",
-   "Press release",
-   "National Short-Term Letting Register to open on Wednesday",
-   "27 November 2026;",
-   "Department of Enterprise, Tourism and Employment;",
+   "Department of Education and Youth;",
    "Press release",
    "Filters",
    "Categories",
@@ -5353,7 +5353,7 @@
    "Clear filters",
    "Apply filters"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "jp-isa-press": {
   "fp": "28446b32d4777aa0a8bfb2f05923caa1da3fbc425d3e165096d7e8f50cf9701f",
@@ -5506,7 +5506,7 @@
    "に掲載しております。",
    "ページトップ"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "jp-jasso": {
   "fp": "29d539ffea64d34a11f3846ae587d66b9dd72dfc43059c49ad15427904609a11",
@@ -5583,7 +5583,7 @@
    "View all",
    "Search"
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  },
  "us-sits": {
   "fp": "048487b445e04d80506e00b65a9b42163160fe8ff8c3500c099df10f9139670c",
@@ -5809,6 +5809,6 @@
    "for information about upcoming SEVIS releases.",
    "Guidance documents help the public understand how U.S. Immigration and Customs Enforcement (ICE) administers its statutory and regulatory authorities. In general, guidance documents lack the force and effect of law, except as authorized by law or as incorporated into a contract."
   ],
-  "checked": "2026-11-30T12:35:38.508980+00:00"
+  "checked": "2026-12-01T05:17:34.532765+00:00"
  }
 }
