@@ -1,44 +1,41 @@
-# Official-source scan, 01 December 2026 05:17 UTC
+# Official-source scan, 02 December 2026 00:40 UTC
 
-24 of 35 sources checked. 3 possible change(s). 11 source(s) unreachable.
+24 of 35 sources checked. 2 possible change(s). 11 source(s) unreachable.
 
-## United States: White House: presidential actions
-Source: https://www.whitehouse.gov/presidential-actions/
-+ November 30, 2026
-+ November 30, 2026
-- Presidential Determination Concerning Wildfire Suppression Activities in the United States
-- November 9, 2026
-
-## South Korea: Korean government: student visa money to show
-Source: https://www.korea.kr/news/policyNewsView.do?newsId=148916751
-- 숙박·식사·체험 10만 원대? 1박 2일 '촌캉스'에 빠진 사람들
+## Canada: IRCC: notices
+Source: https://www.canada.ca/en/immigration-refugees-citizenship/news/notices.html
++ Notice – 2027 provincial and territorial allocations under the international student cap
++ December 1, 2026
++ 2026-12-01
+- November 27, 2026
+- 2026-11-27
 
 ## Ireland: Department of Justice: press releases
 Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Minister O'Brien announces completion of over 300,000 home energy upgrades with government support since 2019
-+ Department of Climate, Energy and the Environment;
-+ Minister Collins engages with growers and sector representatives at Horticulture Industry Forum meeting
-+ Department of Agriculture, Food and the Marine;
-+ Minister Canney hosts EU Formal Transport, Telecommunications and Energy Council in Brussels
-+ Department of Transport;
-+ Minister Lawless extends deadline for Expressions of Interest under the HEI Student Accommodation Programme
-+ Department of Further and Higher Education, Research, Innovation and Science;
-+ Ireland’s first-ever Major International Sports Events Policy and Strategy Framework published
-+ 2026 Green Flag Awards: OPW earns 14 awards for public parks and gardens and 8 Green Heritage Site Accreditation awards
-+ Minister Heydon announces advance payments of approximately €178 million to over 42,500 ACRES farmers
-+ Department of Agriculture, Food and the Marine;
-- Minister Kevin “Boxer” Moran announces approval for the submission of the Midleton Flood Relief Scheme for Planning
-- Over 4,000 people set to attend the Gleneagle Arena in Killarney to receive their Irish Citizenship
-- Department of Justice, Home Affairs and Migration;
-- Minister McConalogue to address the European Parliament's Committee on Culture and Education (CULT Committee)
-- Pilot funding scheme to safeguard UNESCO World Heritage open for applications
-- Department of Housing, Local Government and Heritage;
-- €2 million investment supports ten women’s health research projects
-- Department of Health;
-- Minister McEntee chairs final meeting of EU Trade Ministers under Ireland’s EU Presidency
-- Department of Foreign Affairs and Trade;
-- Minister of State Richmond to attend the Foreign Affairs Council (Development) and the Global Gateway Board meeting
-- Department of Foreign Affairs and Trade;
++ Met Éireann launches flood forecasting resource for the public
++ 2 December 2026;
++ Department of Housing, Local Government and Heritage;
++ Minister McEntee highlights growing Ireland-Mexico trade relationship at report launch
++ 1 December 2026;
++ Department of Foreign Affairs and Trade;
++ Minister McEntee and Minister Richmond announce 2026 Presidential Distinguished Service Award Recipients
++ 1 December 2026;
++ Department of Foreign Affairs and Trade;
++ Minister Jim O’Callaghan to publish the National Cyber Security Bill 2026
++ 1 December 2026;
++ Department of Justice, Home Affairs and Migration;
+- Minister O'Brien announces completion of over 300,000 home energy upgrades with government support since 2019
+- 30 November 2026;
+- Department of Climate, Energy and the Environment;
+- Minister Collins engages with growers and sector representatives at Horticulture Industry Forum meeting
+- 30 November 2026;
+- Minister Canney hosts EU Formal Transport, Telecommunications and Energy Council in Brussels
+- 30 November 2026;
+- Department of Transport;
+- Minister Lawless extends deadline for Expressions of Interest under the HEI Student Accommodation Programme
+- 30 November 2026;
+- Ireland’s first-ever Major International Sports Events Policy and Strategy Framework published
+- 30 November 2026;
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
