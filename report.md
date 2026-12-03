@@ -1,41 +1,33 @@
-# Official-source scan, 02 December 2026 00:40 UTC
+# Official-source scan, 03 December 2026 01:16 UTC
 
-24 of 35 sources checked. 2 possible change(s). 11 source(s) unreachable.
-
-## Canada: IRCC: notices
-Source: https://www.canada.ca/en/immigration-refugees-citizenship/news/notices.html
-+ Notice – 2027 provincial and territorial allocations under the international student cap
-+ December 1, 2026
-+ 2026-12-01
-- November 27, 2026
-- 2026-11-27
+23 of 35 sources checked. 1 possible change(s). 12 source(s) unreachable.
 
 ## Ireland: Department of Justice: press releases
 Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Met Éireann launches flood forecasting resource for the public
-+ 2 December 2026;
-+ Department of Housing, Local Government and Heritage;
-+ Minister McEntee highlights growing Ireland-Mexico trade relationship at report launch
-+ 1 December 2026;
-+ Department of Foreign Affairs and Trade;
-+ Minister McEntee and Minister Richmond announce 2026 Presidential Distinguished Service Award Recipients
-+ 1 December 2026;
-+ Department of Foreign Affairs and Trade;
-+ Minister Jim O’Callaghan to publish the National Cyber Security Bill 2026
-+ 1 December 2026;
-+ Department of Justice, Home Affairs and Migration;
-- Minister O'Brien announces completion of over 300,000 home energy upgrades with government support since 2019
-- 30 November 2026;
-- Department of Climate, Energy and the Environment;
-- Minister Collins engages with growers and sector representatives at Horticulture Industry Forum meeting
-- 30 November 2026;
-- Minister Canney hosts EU Formal Transport, Telecommunications and Energy Council in Brussels
-- 30 November 2026;
-- Department of Transport;
-- Minister Lawless extends deadline for Expressions of Interest under the HEI Student Accommodation Programme
-- 30 November 2026;
-- Ireland’s first-ever Major International Sports Events Policy and Strategy Framework published
-- 30 November 2026;
++ Minister Byrne represents Ireland at OSCE Ministerial Council
++ 3 December 2026;
++ Minister O'Brien announces €36 million investment in 33 Climate Action projects to support a sustainable transition in the Midlands
++ Department of Climate, Energy and the Environment;
++ Minister Jim O’Callaghan welcomes adoption of EU-INTERPOL Cooperation Agreement under Irish Presidency
++ Minister O'Brien announces €30 million in further funding for community climate action
++ Department of Climate, Energy and the Environment;
++ Tánaiste appoints three new Members to the Financial Services and Pensions Ombudsman Council
++ Department of Finance;
++ Annual Missing Persons Day held at Croke Park
++ Minister Heydon confirms commencement of €9.5 million in payments under Protein Aid Scheme
++ Minister Burke announces appointments to the Boards of National Cultural Institutions
+- Met Éireann launches flood forecasting resource for the public
+- Department of Housing, Local Government and Heritage;
+- Minister McEntee highlights growing Ireland-Mexico trade relationship at report launch
+- 1 December 2026;
+- Minister McEntee and Minister Richmond announce 2026 Presidential Distinguished Service Award Recipients
+- 1 December 2026;
+- Minister Jim O’Callaghan to publish the National Cyber Security Bill 2026
+- 1 December 2026;
+- Ireland hosts the High-Level Conference on the Future of Work in Dublin
+- 1 December 2026;
+- Department of Enterprise, Tourism and Employment;
+- Minister Lawless welcomes record 85,500 students supported through SUSI in landmark year for student assistance
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
@@ -43,6 +35,7 @@ Source: https://www.gov.ie/en/department-of-justice/press-releases/
 - Irish Immigration Service: student finances (https://www.irishimmigration.ie/information-on-student-finances/): HTTPError: HTTP Error 403: Forbidden
 - Study Australia: visa charges (https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-application-charge-increase): HTTPError: HTTP Error 404: Not Found
 - Austrian government: reference rate for means of subsistence (https://www.migration.gv.at/en/service/): HTTPError: HTTP Error 403: Forbidden
+- OeAD: residence permit for students (https://oead.at/en/to-austria/entry-and-residence/residence-permit-student-no-mobility-programme): TimeoutError: The read operation timed out
 - State Secretariat for Migration (SEM): press releases (https://www.sem.admin.ch/sem/en/home/sem/medien.html): HTTPError: HTTP Error 404: Not Found
 - State Secretariat for Migration (SEM): entry, residence and working (https://www.sem.admin.ch/sem/en/home/themen.html): HTTPError: HTTP Error 404: Not Found
 - Campus France: news (covers Bienvenue en France label updates) (https://www.campusfrance.org/en/actu): HTTPError: HTTP Error 404: Not Found
