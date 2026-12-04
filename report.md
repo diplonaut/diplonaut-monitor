@@ -1,47 +1,39 @@
-# Official-source scan, 04 December 2026 03:41 UTC
+# Official-source scan, 04 December 2026 14:07 UTC
 
-24 of 35 sources checked. 3 possible change(s). 11 source(s) unreachable.
+24 of 35 sources checked. 2 possible change(s). 11 source(s) unreachable.
 
-## United States: White House: presidential actions
-Source: https://www.whitehouse.gov/presidential-actions/
-+ December 3, 2026
-- VETERANS DAY, 2026
+## Sweden: Swedish Migration Agency: higher education studies
+Source: https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education
++ 2026-12-04
++ Temporary suspension of expulsions for certain young adults
++ The Swedish Migration Agency has decided to temporarily suspend certain expulsions of young adults. If this applies to you, you do not need to leave Sweden for now.
 
 ## Ireland: Department of Justice: press releases
 Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Construction and Quarrying Fuel Support Scheme open for applications
-+ Department of the Taoiseach;
-+ Minister Jim O’Callaghan chairs meeting of Home Affairs Ministers
-+ Minister Heydon meets UK counterpart and strengthens trade relations in visit to London
-+ Deadline extension to 2027 Scheme of Investment Aid for the Development of the Commercial Horticulture Sector
-+ Tax revenues remain strong to end-November and public expenditure continues to target delivery of public services and infrastructure investment - Tánaiste Simon Harris & Minister Jack Chambers
-+ Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation;
-+ Minister Burke welcomes growth in both overseas and domestic tourism
-+ Department of Enterprise, Tourism and Employment;
-+ Minister Burke to lead EU discussions on jobs, investment and business growth
-+ Department of Enterprise, Tourism and Employment;
-+ Minister Naughton announces reappointment of Chairperson and confirms selection of Ministerial Nominee to the National Council for Curriculum and Assessment (NCCA)
-- Minister Byrne represents Ireland at OSCE Ministerial Council
-- Department of Foreign Affairs and Trade;
-- Minister O'Brien announces €36 million investment in 33 Climate Action projects to support a sustainable transition in the Midlands
-- 2 December 2026;
-- Department of Climate, Energy and the Environment;
-- Minister Jim O’Callaghan welcomes adoption of EU-INTERPOL Cooperation Agreement under Irish Presidency
-- 2 December 2026;
-- Minister O'Brien announces €30 million in further funding for community climate action
-- 2 December 2026;
-- Department of Climate, Energy and the Environment;
-- Tánaiste appoints three new Members to the Financial Services and Pensions Ombudsman Council
-- 2 December 2026;
-
-## Japan: JASSO: news
-Source: https://www.jasso.go.jp/en/index.html
-+ Maintenance on EJU Online is scheduled(December, 2026)
-+ December 04, 2026
-+ Maintenance on EJU Online is scheduled(December, 2026)
-+ December 04, 2026
-- TJLEC Preparatory Course from April 2027 (one year) accepts application from Overseas(until November 17)
-- August 21, 2026
++ Major milestone reached in construction of new Commemorative Bridge at the Irish National War Memorial Gardens
++ 4 December 2026;
++ Taoiseach and Minister McEntee announce over €2m in Shared Island Civic Society Fund grants
++ 4 December 2026;
++ Department of Foreign Affairs and Trade;
++ Tánaiste welcomes continued strength of the domestic economy in the third quarter
++ 4 December 2026;
++ Minister McEntee announces €1 million in grants from Reconciliation Fund during visit to Northern Ireland
++ 4 December 2026;
++ Department of Foreign Affairs and Trade;
++ Minister Feighan marks successful delivery of SEMIC 2026 during Ireland's Presidency of the Council of the European Union
++ 4 December 2026;
+- 3 December 2026;
+- Minister Jim O’Callaghan chairs meeting of Home Affairs Ministers
+- 3 December 2026;
+- Minister Heydon meets UK counterpart and strengthens trade relations in visit to London
+- 3 December 2026;
+- Deadline extension to 2027 Scheme of Investment Aid for the Development of the Commercial Horticulture Sector
+- 3 December 2026;
+- Tax revenues remain strong to end-November and public expenditure continues to target delivery of public services and infrastructure investment - Tánaiste Simon Harris & Minister Jack Chambers
+- 3 December 2026;
+- Minister Burke welcomes growth in both overseas and domestic tourism
+- 3 December 2026;
+- Department of Enterprise, Tourism and Employment;
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
