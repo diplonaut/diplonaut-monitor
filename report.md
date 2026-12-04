@@ -1,39 +1,36 @@
-# Official-source scan, 04 December 2026 14:07 UTC
+# Official-source scan, 04 December 2026 22:14 UTC
 
-24 of 35 sources checked. 2 possible change(s). 11 source(s) unreachable.
+22 of 35 sources checked. 2 possible change(s). 13 source(s) unreachable.
 
-## Sweden: Swedish Migration Agency: higher education studies
-Source: https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education
-+ 2026-12-04
-+ Temporary suspension of expulsions for certain young adults
-+ The Swedish Migration Agency has decided to temporarily suspend certain expulsions of young adults. If this applies to you, you do not need to leave Sweden for now.
+## South Korea: Korean government: student visa money to show
+Source: https://www.korea.kr/news/policyNewsView.do?newsId=148916751
++ 농어촌 기본소득 17→36개 군으로…주민 1인 당 월 15만 원 지급
 
 ## Ireland: Department of Justice: press releases
 Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Major milestone reached in construction of new Commemorative Bridge at the Irish National War Memorial Gardens
-+ 4 December 2026;
-+ Taoiseach and Minister McEntee announce over €2m in Shared Island Civic Society Fund grants
-+ 4 December 2026;
-+ Department of Foreign Affairs and Trade;
-+ Tánaiste welcomes continued strength of the domestic economy in the third quarter
-+ 4 December 2026;
-+ Minister McEntee announces €1 million in grants from Reconciliation Fund during visit to Northern Ireland
-+ 4 December 2026;
-+ Department of Foreign Affairs and Trade;
-+ Minister Feighan marks successful delivery of SEMIC 2026 during Ireland's Presidency of the Council of the European Union
-+ 4 December 2026;
-- 3 December 2026;
-- Minister Jim O’Callaghan chairs meeting of Home Affairs Ministers
-- 3 December 2026;
-- Minister Heydon meets UK counterpart and strengthens trade relations in visit to London
-- 3 December 2026;
-- Deadline extension to 2027 Scheme of Investment Aid for the Development of the Commercial Horticulture Sector
-- 3 December 2026;
-- Tax revenues remain strong to end-November and public expenditure continues to target delivery of public services and infrastructure investment - Tánaiste Simon Harris & Minister Jack Chambers
-- 3 December 2026;
-- Minister Burke welcomes growth in both overseas and domestic tourism
-- 3 December 2026;
-- Department of Enterprise, Tourism and Employment;
++ Department of Transport publishes new Statement of Strategy 2025–2028
++ Department of Transport;
++ Minister Dillon secures Council agreement on EU Space Services Agency Regulation
++ Department of Enterprise, Tourism and Employment;
++ Minister Jim O’Callaghan chairs meeting of Justice Ministers
++ Minister O'Brien Hosts European Aviation Forum as Part of Ireland's EU Presidency
++ Department of Transport;
++ Iconic Dublin Castle crib gets a new home for Christmas this year - at Christ Church Cathedral
++ Minister McEntee invites applications for Global Ireland Young Leaders Programme 2027
++ Young People bring child participation in decision-making to EU Ministers for Justice
++ Department of Children, Disability and Equality;
+- Minister McEntee announces €1 million in grants from Reconciliation Fund during visit to Northern Ireland
+- Minister Feighan marks successful delivery of SEMIC 2026 during Ireland's Presidency of the Council of the European Union
+- Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation;
+- Minister McEntee welcomes European crisis management leaders to Dublin for meeting of the Network of Directors-General of European Crisis Centres
+- Department of Defence;
+- Irish Presidency secures Council agreement on new EU rules to combat firearms trafficking
+- Minister Heydon announces advance payments of approximately €178 million to over 42,500 ACRES farmers
+- Department of Agriculture, Food and the Marine;
+- Public Consultation on the EU KIDS Act – Closing Date 14 December 2026
+- Department of Culture, Communications and Sport;
+- Construction and Quarrying Fuel Support Scheme open for applications
+- Department of the Taoiseach;
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
@@ -41,11 +38,13 @@ Source: https://www.gov.ie/en/department-of-justice/press-releases/
 - Irish Immigration Service: student finances (https://www.irishimmigration.ie/information-on-student-finances/): HTTPError: HTTP Error 403: Forbidden
 - Study Australia: visa charges (https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-application-charge-increase): HTTPError: HTTP Error 404: Not Found
 - Austrian government: reference rate for means of subsistence (https://www.migration.gv.at/en/service/): HTTPError: HTTP Error 403: Forbidden
+- SIRI: higher education residence permit (https://nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-Education/): URLError: <urlopen error timed out>
+- SIRI: work permits for students (https://nyidanmark.dk/en-GB/Words-and-concepts/SIRI/Work-permits-for-students-in-higher-educational-programmes): URLError: <urlopen error timed out>
 - State Secretariat for Migration (SEM): press releases (https://www.sem.admin.ch/sem/en/home/sem/medien.html): HTTPError: HTTP Error 404: Not Found
 - State Secretariat for Migration (SEM): entry, residence and working (https://www.sem.admin.ch/sem/en/home/themen.html): HTTPError: HTTP Error 404: Not Found
 - Campus France: news (covers Bienvenue en France label updates) (https://www.campusfrance.org/en/actu): HTTPError: HTTP Error 404: Not Found
 - Department of Home Affairs: newsroom (https://www.homeaffairs.gov.au/news-media): HTTPError: HTTP Error 403: Forbidden
-- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): HTTPError: HTTP Error 404: Not Found
+- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): HTTPError: HTTP Error 403: Forbidden
 - Migrationsverket: news archive (https://www.migrationsverket.se/English/About-the-Migration-Agency/Press-and-news/News-archive.html): HTTPError: HTTP Error 404: 
 
 Verify each change on the official page before updating the comparator.
