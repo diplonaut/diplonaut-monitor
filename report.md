@@ -1,16 +1,6 @@
-# Official-source scan, 05 December 2026 05:05 UTC
+# Official-source scan, 05 December 2026 14:52 UTC
 
-24 of 35 sources checked. 1 possible change(s). 11 source(s) unreachable.
-
-## United States: White House: presidential actions
-Source: https://www.whitehouse.gov/presidential-actions/
-+ NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026
-+ December 4, 2026
-+ RENAMING GEOGRAPHIC FEATURES IN THE STATE OF CALIFORNIA TO PRESERVE THE LEGACY OF AMERICAN ICON JOHN WAYNE
-+ December 4, 2026
-- November 12, 2026
-- Nominations and Withdrawals Sent to the Senate
-- November 10, 2026
+24 of 35 sources checked. 0 possible change(s). 11 source(s) unreachable.
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
@@ -22,7 +12,7 @@ Source: https://www.whitehouse.gov/presidential-actions/
 - State Secretariat for Migration (SEM): entry, residence and working (https://www.sem.admin.ch/sem/en/home/themen.html): HTTPError: HTTP Error 404: Not Found
 - Campus France: news (covers Bienvenue en France label updates) (https://www.campusfrance.org/en/actu): HTTPError: HTTP Error 404: Not Found
 - Department of Home Affairs: newsroom (https://www.homeaffairs.gov.au/news-media): HTTPError: HTTP Error 403: Forbidden
-- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): HTTPError: HTTP Error 404: Not Found
+- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): HTTPError: HTTP Error 403: Forbidden
 - Migrationsverket: news archive (https://www.migrationsverket.se/English/About-the-Migration-Agency/Press-and-news/News-archive.html): HTTPError: HTTP Error 404: 
 
 Verify each change on the official page before updating the comparator.
