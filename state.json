@@ -731,7 +731,7 @@
    "First published.",
    "Contents"
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "uk-student-visa": {
   "fp": "470f844af21ee5b64631b5f8088a3cecd93a702dbfc1dc19651c3a697d4cef0a",
@@ -883,7 +883,7 @@
    "Check if you can extend your visa",
    "If you break the conditions of your visa you may not be able to come to the UK again."
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "ca-funds": {
   "fp": "a900c792ef0dcf6dbd723ea44d1512a6d5eb81c5204774d03415cd48f0302831",
@@ -1051,7 +1051,7 @@
    "Page details",
    "2026-08-28"
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "ca-notices": {
   "fp": "26f458a0c5b97432b6b60ccfb8cab8e9d220179910999d377a128d54cda5b7e5",
@@ -1924,7 +1924,7 @@
    "Page details",
    "2026-12-01"
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "us-fedreg": {
   "since": "2026-09-01",
@@ -1949,12 +1949,17 @@
    "2026-22735",
    "2026-23713"
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "us-wh": {
-  "fp": "711fd4c9fb79624659689ee5eb79930a941cc33a99f06445eaae078b53a90d78",
+  "fp": "10590a43d07eb09dc90241a91dc4ae309dba8fc986d5a95165734ed26132ac86",
   "lines": [
    "Presidential Actions",
+   "Providing An Order Of Succession Within The Department of Justice",
+   "Presidential Actions",
+   ",",
+   "Executive Orders",
+   "December 9, 2026",
    "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
    "Presidential Actions",
    ",",
@@ -1999,14 +2004,9 @@
    "Presidential Actions",
    ",",
    "Executive Orders",
-   "November 20, 2026",
-   "Nominations Sent to the Senate",
-   "Presidential Actions",
-   ",",
-   "Nominations & Appointments",
-   "November 16, 2026"
+   "November 20, 2026"
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "de-funds": {
   "fp": "7a70e64f90f01ac7bc7cc0ec0cfa6b0a3d2aa0e25687e6d45dbfd0028f426876",
@@ -2054,7 +2054,7 @@
    "Mail",
    "nach oben"
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "nl-amounts": {
   "fp": "d490377be6f04888da3a93b2252342f6e5c75bad8267c36418b997d191bbf598",
@@ -2425,7 +2425,7 @@
    "All income requirements:",
    "Income requirements: independent, sustainable and sufficient income"
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "ie-funds": {
   "fp": "33818f97173330a8e045f77d969e0f59af64a14ec0d5f640a3480923443b278e",
@@ -2619,7 +2619,7 @@
    "Services consulaires",
    "Dans cette section, vous trouverez des informations sur votre inscription, une naissance, comment demander une carte d'identité ..."
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "be-dofi": {
   "fp": "b068b40e5527a27db2918b311d7ab65b72b8e58cafc5a222bc21a0b971e3b9c0",
@@ -2667,7 +2667,7 @@
    "Bijlage 32 Verbintenis tot tenlasteneming (docx)",
    "14.38 KB"
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "au-news": {
   "fp": "dc9bd1b7c93c3ac0dbafe5667d3257d8763546ce959ca8208e767085b19a37dc",
@@ -3467,7 +3467,7 @@
    "Here",
    "you will find our FAQs on entry and residence for third-country students."
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "dk-siri": {
   "fp": "2a351e2ef22eb5114924e27940eec6d58248ab3cb496bb20549b140f2ddce19b",
@@ -4536,7 +4536,7 @@
    "New rules for researchers and doctoral students",
    "The Swedish Parliament has decided on new rules for researchers and doctoral students. The rules mean, among other things, that doctoral students with a hosting agreement can receive a residence permit for research, that it will be easier to receive a permanent residence permit, and that you can apply for another permit in Sweden in more situations."
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "jp-work": {
   "fp": "bb98290744fe5ba408a983434cef6366215de342202e459b20655b5eaee4e7b7",
@@ -4738,7 +4738,7 @@
    "正しく表示されない場合は、最新バージョンをご利用ください。",
    "ページトップ"
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "kr-funds": {
   "fp": "91c6bfd4e4d339d9f8130d6e825440dfc5e0e999d1b9bdb0b6a0bb9ba217edaa",
@@ -4767,7 +4767,7 @@
    "농어촌 기본소득 17→36개 군으로…주민 1인당 월 15만 원 지급",
    "15만 원이 동네 한 바퀴를 돈다"
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "kr-d10": {
   "fp": "dba56bcdb5143c5c510b527c8186e5ba9ad4ec1d50327ee71a9526d3f741633d",
@@ -4831,7 +4831,7 @@
    "공공누리 AI유형(출처표시)",
    "\" 조건에 따라 누구나 이용할 수 있습니다."
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "_failed": [
   "at-funds",
@@ -4840,8 +4840,11 @@
   "ch-entry",
   "ch-media",
   "de-daad-news",
+  "dk-siri",
+  "dk-work",
   "fr-campusfrance-actu",
   "fr-fees",
+  "ie-funds",
   "se-mv-news",
   "us-dos"
  ],
@@ -5020,7 +5023,7 @@
    "General",
    "Show results"
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "au-news-listing": {
   "fp": "dc9fb296d6395455963ab6db2f24afe681179366884c325b3cf9fa453a03601b",
@@ -5088,7 +5091,7 @@
    "Footer content",
    "arrow_upward"
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "de-aa-news": {
   "fp": "8dde0b82460792f28e98a659427fa1d4e410a792e93f588d3a5e390a2141852a",
@@ -5104,10 +5107,10 @@
    "Mail",
    "Top of page"
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "ie-doj-press": {
-  "fp": "f3574b9a7b04651e1dae1a71774f879d99cee97c72e63bec5d6ff03830b7411d",
+  "fp": "8f4330ac882768f7fd09e2af5ccef27d50afe5789305735e3dbb48c77033d629",
   "lines": [
    "Did you find what you were looking for?",
    "Find what you were looking for?",
@@ -5119,6 +5122,18 @@
    "search",
    "100 results",
    "with category",
+   "Third Tranche of Basic Income for the Arts Recipients Notified",
+   "10 December 2026;",
+   "Department of Culture, Communications and Sport;",
+   "Press release",
+   "Minister of State Catherine Ardagh addresses the European Crime Prevention Network",
+   "9 December 2026;",
+   "Department of Justice, Home Affairs and Migration;",
+   "Press release",
+   "Statement by the Minister for Defence following the conclusion of the Inquest into the death of Private Seán Rooney",
+   "9 December 2026;",
+   "Department of Defence;",
+   "Press release",
    "Highly pathogenic avian influenza outbreak confirmed in commercial poultry flock in Co. Cavan",
    "9 December 2026;",
    "Department of Agriculture, Food and the Marine;",
@@ -5146,19 +5161,6 @@
    "Minister for Defence, Helen McEntee, TD, welcomes the publication of Defence Forces HR, Inclusion, and Value Our People Strategies",
    "9 December 2026;",
    "Department of Defence;",
-   "Press release",
-   "Minister Heydon announces €6.45 million Animal Welfare Grants for 93 animal charities nationwide",
-   "9 December 2026;",
-   "Department of Agriculture, Food and the Marine;",
-   "Press release",
-   "Government agrees a range of actions to address the regulatory and administrative burden faced by businesses",
-   "9 December 2026;",
-   "Department of the Taoiseach;",
-   "Press release",
-   "Tánaiste Simon Harris and Minister James Browne announce increased spending capacity for Local Authorities",
-   "9 December 2026;",
-   "Department of Finance;",
-   "Department of Housing, Local Government and Heritage;",
    "Press release",
    "Filters",
    "Categories",
@@ -5358,7 +5360,7 @@
    "Clear filters",
    "Apply filters"
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "jp-isa-press": {
   "fp": "28446b32d4777aa0a8bfb2f05923caa1da3fbc425d3e165096d7e8f50cf9701f",
@@ -5511,7 +5513,7 @@
    "に掲載しております。",
    "ページトップ"
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "jp-jasso": {
   "fp": "502f62df7b3982d1d72990e50882d22d5b4c93569a8d366447682ec9b2281d09",
@@ -5586,7 +5588,7 @@
    "View all",
    "Search"
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  },
  "us-sits": {
   "fp": "048487b445e04d80506e00b65a9b42163160fe8ff8c3500c099df10f9139670c",
@@ -5812,6 +5814,6 @@
    "for information about upcoming SEVIS releases.",
    "Guidance documents help the public understand how U.S. Immigration and Customs Enforcement (ICE) administers its statutory and regulatory authorities. In general, guidance documents lack the force and effect of law, except as authorized by law or as incorporated into a contract."
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-10T07:13:45.050723+00:00"
  }
 }
