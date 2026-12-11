@@ -1,57 +1,45 @@
-# Official-source scan, 11 December 2026 02:09 UTC
+# Official-source scan, 11 December 2026 18:50 UTC
 
 23 of 35 sources checked. 4 possible change(s). 12 source(s) unreachable.
 
-## United Kingdom: Home Office: statements of changes to the Immigration Rules
-Source: https://www.gov.uk/government/collections/immigration-rules-statement-of-changes
-+ 10 December 2026
-+ Statement of changes to the Immigration Rules: HC 791, 10 December 2026
-+ 10 December 2026
-+ 10 December 2026
-+ 10 December 2026
-+ Added the statement of changes to the Immigration Rules: HC 791, 10 December 2026.
+## United States: Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program
+Source: https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the
 
-## United States: White House: presidential actions
-Source: https://www.whitehouse.gov/presidential-actions/
-+ Protecting Americans from Foreign Extremism
-+ December 10, 2026
-+ Establishing the National Compact to Defeat Violent Crime
-+ December 10, 2026
-- NATIONAL ADOPTION MONTH, 2026
-- November 20, 2026
-- PROTECTING THE EXECUTIVE’S PRIVILEGES AND ENHANCING EFFICIENCIES IN FEDERAL CONTRACTING
-- November 20, 2026
+## United States: Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans
+Source: https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans
 
 ## South Korea: Korean government: student visa money to show
 Source: https://www.korea.kr/news/policyNewsView.do?newsId=148916751
-- 15만 원이 동네 한 바퀴를 돈다
++ [보도설명자료][12.10.목 MBC] 안 내도 될 돈 90만 원, 환자부담... 테이프 한장 끼워 비급여 둔갑 관련
++ [보도설명자료][12.10.목 MBC] 안 내도 될 돈 90만 원, 환자부담... 테이프 한장 끼워 비급여 둔갑 관련
+- 농어촌 기본소득 17→36개 군으로…주민 1인당 월 15만 원 지급
 
 ## Ireland: Department of Justice: press releases
 Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Minister Byrne welcomes enhanced EU-UK cooperation on call with UK Minister Falconer
-+ High-Level Statement from Minister O'Brien on behalf of the European Union and Ireland at COP 31
-+ Department of Climate, Energy and the Environment;
-+ Minister O'Brien launches Ireland's Roadmap on Transitioning Away from Fossil Fuels at COP31
-+ Department of Climate, Energy and the Environment;
-+ Tuvalu and Ireland to co-host second International Conference on Transitioning Away from Fossil Fuels
-+ Department of Climate, Energy and the Environment;
-+ Joint Declaration of the EU on the Cover Decision – COP31
-+ Department of Climate, Energy and the Environment;
-+ International momentum builds behind Ireland's COP31 Declaration on Surplus Food Sharing and Redistribution
-+ Department of Climate, Energy and the Environment;
-+ Minister O'Brien chairs final EU Energy and Environment Council meetings of Ireland's EU Presidency
-- Third Tranche of Basic Income for the Arts Recipients Notified
-- Minister of State Catherine Ardagh addresses the European Crime Prevention Network
-- 9 December 2026;
-- Department of Justice, Home Affairs and Migration;
-- Statement by the Minister for Defence following the conclusion of the Inquest into the death of Private Seán Rooney
-- 9 December 2026;
-- Department of Defence;
-- Highly pathogenic avian influenza outbreak confirmed in commercial poultry flock in Co. Cavan
-- 9 December 2026;
-- Department of Agriculture, Food and the Marine;
-- Minister Peter Burke announces appointments to the Boards of National Cultural Institutions
-- 9 December 2026;
++ Minister Naughton publishes updated guidance on AI in schools
++ 11 December 2026;
++ Department of Education and Youth;
++ Minister Jim O’Callaghan addresses the European Judicial Network in Civil and Commercial Matters
++ 11 December 2026;
++ Department of Justice, Home Affairs and Migration;
++ Minister Jim O'Callaghan opens new north Dublin refuge
++ 11 December 2026;
++ Department of Justice, Home Affairs and Migration;
++ Tánaiste Simon Harris and Minister Darragh O’Brien launch public consultation on the development of Sustainable Aviation Fuel
++ 11 December 2026;
++ Department of Finance;
+- Minister Byrne welcomes enhanced EU-UK cooperation on call with UK Minister Falconer
+- 10 December 2026;
+- Department of Foreign Affairs and Trade;
+- High-Level Statement from Minister O'Brien on behalf of the European Union and Ireland at COP 31
+- 10 December 2026;
+- Department of Climate, Energy and the Environment;
+- Minister O'Brien launches Ireland's Roadmap on Transitioning Away from Fossil Fuels at COP31
+- 10 December 2026;
+- Department of Climate, Energy and the Environment;
+- Tuvalu and Ireland to co-host second International Conference on Transitioning Away from Fossil Fuels
+- 10 December 2026;
+- Department of Climate, Energy and the Environment;
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
