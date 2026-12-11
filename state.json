@@ -1,6 +1,6 @@
 {
  "uk-soc": {
-  "fp": "8314088bf895f9f8e79f9321cb238452a5c715bd514f0686ebbc40985db16161",
+  "fp": "a172c19cf2251633003b7932c55db0e0a4ad7ea414b3af408cf82a5b67492eac",
   "lines": [
    "Collection",
    "Immigration Rules: statement of changes",
@@ -10,11 +10,14 @@
    "Published:",
    "22 January 2014",
    "Last updated:",
-   "3 September 2026",
+   "10 December 2026",
    "—",
    "See all updates",
    "Get emails about this page",
    "Statement of changes to the Immigration Rules: 2026",
+   "Statement of changes to the Immigration Rules: HC 791, 10 December 2026",
+   "10 December 2026",
+   "Policy paper",
    "Statement of changes to the Immigration Rules: HC 584, 3 September 2026",
    "3 September 2026",
    "Policy paper",
@@ -603,8 +606,10 @@
    "Policy paper",
    "Updates to this page",
    "Last updated:",
-   "3 September 2026",
+   "10 December 2026",
    "Show all updates",
+   "10 December 2026",
+   "Added the statement of changes to the Immigration Rules: HC 791, 10 December 2026.",
    "3 September 2026",
    "Added a link to the statement of changes to the Immigration Rules: HC 584, 3 September 2026.",
    "9 July 2026",
@@ -731,7 +736,7 @@
    "First published.",
    "Contents"
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "uk-student-visa": {
   "fp": "470f844af21ee5b64631b5f8088a3cecd93a702dbfc1dc19651c3a697d4cef0a",
@@ -883,7 +888,7 @@
    "Check if you can extend your visa",
    "If you break the conditions of your visa you may not be able to come to the UK again."
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "ca-funds": {
   "fp": "a900c792ef0dcf6dbd723ea44d1512a6d5eb81c5204774d03415cd48f0302831",
@@ -1051,7 +1056,7 @@
    "Page details",
    "2026-08-28"
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "ca-notices": {
   "fp": "26f458a0c5b97432b6b60ccfb8cab8e9d220179910999d377a128d54cda5b7e5",
@@ -1924,7 +1929,7 @@
    "Page details",
    "2026-12-01"
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "us-fedreg": {
   "since": "2026-09-01",
@@ -1949,12 +1954,22 @@
    "2026-22735",
    "2026-23713"
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "us-wh": {
-  "fp": "10590a43d07eb09dc90241a91dc4ae309dba8fc986d5a95165734ed26132ac86",
+  "fp": "da1a2c4aa5fe6784bc64c6d58e914fcceebf0a83e7eedd80e3b1e1e4f7450b82",
   "lines": [
    "Presidential Actions",
+   "Protecting Americans from Foreign Extremism",
+   "Presidential Actions",
+   ",",
+   "Proclamations",
+   "December 10, 2026",
+   "Establishing the National Compact to Defeat Violent Crime",
+   "Presidential Actions",
+   ",",
+   "Executive Orders",
+   "December 10, 2026",
    "Providing An Order Of Succession Within The Department of Justice",
    "Presidential Actions",
    ",",
@@ -1994,19 +2009,9 @@
    "Presidential Actions",
    ",",
    "Presidential Memoranda",
-   "November 23, 2026",
-   "NATIONAL ADOPTION MONTH, 2026",
-   "Presidential Actions",
-   ",",
-   "Proclamations",
-   "November 20, 2026",
-   "PROTECTING THE EXECUTIVE’S PRIVILEGES AND ENHANCING EFFICIENCIES IN FEDERAL CONTRACTING",
-   "Presidential Actions",
-   ",",
-   "Executive Orders",
-   "November 20, 2026"
+   "November 23, 2026"
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "de-funds": {
   "fp": "7a70e64f90f01ac7bc7cc0ec0cfa6b0a3d2aa0e25687e6d45dbfd0028f426876",
@@ -2054,7 +2059,7 @@
    "Mail",
    "nach oben"
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "nl-amounts": {
   "fp": "d490377be6f04888da3a93b2252342f6e5c75bad8267c36418b997d191bbf598",
@@ -2425,7 +2430,7 @@
    "All income requirements:",
    "Income requirements: independent, sustainable and sufficient income"
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "ie-funds": {
   "fp": "33818f97173330a8e045f77d969e0f59af64a14ec0d5f640a3480923443b278e",
@@ -2506,7 +2511,7 @@
    "Master’s Degree",
    "Doctoral Degree."
   ],
-  "checked": "2026-12-09T16:06:15.136563+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "be-funds": {
   "fp": "159e655a6478e86d808af841f22630009eb319964b37343eacf725c32cee500f",
@@ -2619,7 +2624,7 @@
    "Services consulaires",
    "Dans cette section, vous trouverez des informations sur votre inscription, une naissance, comment demander une carte d'identité ..."
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "be-dofi": {
   "fp": "b068b40e5527a27db2918b311d7ab65b72b8e58cafc5a222bc21a0b971e3b9c0",
@@ -2667,7 +2672,7 @@
    "Bijlage 32 Verbintenis tot tenlasteneming (docx)",
    "14.38 KB"
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "au-news": {
   "fp": "dc9bd1b7c93c3ac0dbafe5667d3257d8763546ce959ca8208e767085b19a37dc",
@@ -3467,7 +3472,7 @@
    "Here",
    "you will find our FAQs on entry and residence for third-country students."
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "dk-siri": {
   "fp": "2a351e2ef22eb5114924e27940eec6d58248ab3cb496bb20549b140f2ddce19b",
@@ -4536,7 +4541,7 @@
    "New rules for researchers and doctoral students",
    "The Swedish Parliament has decided on new rules for researchers and doctoral students. The rules mean, among other things, that doctoral students with a hosting agreement can receive a residence permit for research, that it will be easier to receive a permanent residence permit, and that you can apply for another permit in Sweden in more situations."
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "jp-work": {
   "fp": "bb98290744fe5ba408a983434cef6366215de342202e459b20655b5eaee4e7b7",
@@ -4738,10 +4743,10 @@
    "正しく表示されない場合は、最新バージョンをご利用ください。",
    "ページトップ"
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "kr-funds": {
-  "fp": "91c6bfd4e4d339d9f8130d6e825440dfc5e0e999d1b9bdb0b6a0bb9ba217edaa",
+  "fp": "f202eb8dba7982068cb9f7c14eed37d0c4f12fc4f206f482f105b0e2899843fa",
   "lines": [
    "유학생 비자 발급시 재정능력 심사 완화…시간제 취업도 허용",
    "법무부, 외국인 유학생 비자제도 개선…다음달 3일부터 시행",
@@ -4764,10 +4769,9 @@
    "이 밖에 유학생이 법령에 따라 의무로 규정된 현장실습, 교육부 고시에 따른 ‘표준 현장실습학기제’에 참여하는 경우에는 시간제 취업 허가를 받지 않아도 내국인 학생과 동일한 실습 기회를 부여받게 된다.",
    "법무부는 “앞으로도 관계부처 및 대학과 지속으로 협력해 우수 유학생 유치를 지원하면서도, 유학 제도가 불법 체류·불법 취업의 통로로 악용되지 않도록 적정한 체류 관리를 통한 유학생의 질적 성장을 위해 노력하겠다”고 밝혔다.",
    "다음 각 호의 어느 하나에 해당하는 자는 500만원 이하의 벌금에 처한다.",
-   "농어촌 기본소득 17→36개 군으로…주민 1인당 월 15만 원 지급",
-   "15만 원이 동네 한 바퀴를 돈다"
+   "농어촌 기본소득 17→36개 군으로…주민 1인당 월 15만 원 지급"
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "kr-d10": {
   "fp": "dba56bcdb5143c5c510b527c8186e5ba9ad4ec1d50327ee71a9526d3f741633d",
@@ -4831,7 +4835,7 @@
    "공공누리 AI유형(출처표시)",
    "\" 조건에 따라 누구나 이용할 수 있습니다."
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "_failed": [
   "at-funds",
@@ -4844,7 +4848,6 @@
   "dk-work",
   "fr-campusfrance-actu",
   "fr-fees",
-  "ie-funds",
   "se-mv-news",
   "us-dos"
  ],
@@ -5023,7 +5026,7 @@
    "General",
    "Show results"
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "au-news-listing": {
   "fp": "dc9fb296d6395455963ab6db2f24afe681179366884c325b3cf9fa453a03601b",
@@ -5091,7 +5094,7 @@
    "Footer content",
    "arrow_upward"
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "de-aa-news": {
   "fp": "8dde0b82460792f28e98a659427fa1d4e410a792e93f588d3a5e390a2141852a",
@@ -5107,10 +5110,10 @@
    "Mail",
    "Top of page"
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "ie-doj-press": {
-  "fp": "8f4330ac882768f7fd09e2af5ccef27d50afe5789305735e3dbb48c77033d629",
+  "fp": "3f2499e80b6336a890b3bc84b5c3e629dd43ada32f63026fbe0606dbbd63d754",
   "lines": [
    "Did you find what you were looking for?",
    "Find what you were looking for?",
@@ -5122,45 +5125,45 @@
    "search",
    "100 results",
    "with category",
-   "Third Tranche of Basic Income for the Arts Recipients Notified",
+   "Minister Byrne welcomes enhanced EU-UK cooperation on call with UK Minister Falconer",
+   "10 December 2026;",
+   "Department of Foreign Affairs and Trade;",
+   "Press release",
+   "High-Level Statement from Minister O'Brien on behalf of the European Union and Ireland at COP 31",
+   "10 December 2026;",
+   "Department of Climate, Energy and the Environment;",
+   "Press release",
+   "Minister O'Brien launches Ireland's Roadmap on Transitioning Away from Fossil Fuels at COP31",
+   "10 December 2026;",
+   "Department of Climate, Energy and the Environment;",
+   "Press release",
+   "Tuvalu and Ireland to co-host second International Conference on Transitioning Away from Fossil Fuels",
+   "10 December 2026;",
+   "Department of Climate, Energy and the Environment;",
+   "Press release",
+   "Joint Declaration of the EU on the Cover Decision – COP31",
+   "10 December 2026;",
+   "Department of Climate, Energy and the Environment;",
+   "Press release",
+   "International momentum builds behind Ireland's COP31 Declaration on Surplus Food Sharing and Redistribution",
+   "10 December 2026;",
+   "Department of Climate, Energy and the Environment;",
+   "Press release",
+   "Minister O'Brien chairs final EU Energy and Environment Council meetings of Ireland's EU Presidency",
+   "10 December 2026;",
+   "Department of Climate, Energy and the Environment;",
+   "Press release",
+   "Minister Chambers publishes Report on Progress on Accelerating Infrastructure",
+   "10 December 2026;",
+   "Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation;",
+   "Press release",
+   "Procurement launched for Ireland’s Cell Broadcast Public Warning System",
    "10 December 2026;",
    "Department of Culture, Communications and Sport;",
    "Press release",
-   "Minister of State Catherine Ardagh addresses the European Crime Prevention Network",
-   "9 December 2026;",
-   "Department of Justice, Home Affairs and Migration;",
-   "Press release",
-   "Statement by the Minister for Defence following the conclusion of the Inquest into the death of Private Seán Rooney",
-   "9 December 2026;",
-   "Department of Defence;",
-   "Press release",
-   "Highly pathogenic avian influenza outbreak confirmed in commercial poultry flock in Co. Cavan",
-   "9 December 2026;",
-   "Department of Agriculture, Food and the Marine;",
-   "Press release",
-   "Minister Peter Burke announces appointments to the Boards of National Cultural Institutions",
-   "9 December 2026;",
-   "Department of Culture, Communications and Sport;",
-   "Press release",
-   "Ireland’s labour market remains strong but more challenging for youngest workers aged 15 to 19",
-   "9 December 2026;",
-   "Department of Enterprise, Tourism and Employment;",
-   "Press release",
-   "Minister Burke moves to introduce statutory leave for pregnancy loss",
-   "9 December 2026;",
-   "Department of Enterprise, Tourism and Employment;",
-   "Press release",
-   "Minister Chambers publishes the first comprehensive survey of Artificial Intelligence use across the public service",
-   "9 December 2026;",
-   "Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation;",
-   "Press release",
-   "Minister McEntee and Minister Richmond launch 2027/2028 Emigrant Support Programme",
-   "9 December 2026;",
-   "Department of Foreign Affairs and Trade;",
-   "Press release",
-   "Minister for Defence, Helen McEntee, TD, welcomes the publication of Defence Forces HR, Inclusion, and Value Our People Strategies",
-   "9 December 2026;",
-   "Department of Defence;",
+   "Minister Browne approves €5m funding for new Na Píobairí Uilleann Museum and Cultural Centre on Dublin’s historic Henrietta Street",
+   "10 December 2026;",
+   "Department of Housing, Local Government and Heritage;",
    "Press release",
    "Filters",
    "Categories",
@@ -5360,7 +5363,7 @@
    "Clear filters",
    "Apply filters"
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "jp-isa-press": {
   "fp": "28446b32d4777aa0a8bfb2f05923caa1da3fbc425d3e165096d7e8f50cf9701f",
@@ -5513,7 +5516,7 @@
    "に掲載しております。",
    "ページトップ"
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "jp-jasso": {
   "fp": "502f62df7b3982d1d72990e50882d22d5b4c93569a8d366447682ec9b2281d09",
@@ -5588,7 +5591,7 @@
    "View all",
    "Search"
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  },
  "us-sits": {
   "fp": "048487b445e04d80506e00b65a9b42163160fe8ff8c3500c099df10f9139670c",
@@ -5814,6 +5817,6 @@
    "for information about upcoming SEVIS releases.",
    "Guidance documents help the public understand how U.S. Immigration and Customs Enforcement (ICE) administers its statutory and regulatory authorities. In general, guidance documents lack the force and effect of law, except as authorized by law or as incorporated into a contract."
   ],
-  "checked": "2026-12-10T07:13:45.050723+00:00"
+  "checked": "2026-12-11T02:09:08.868380+00:00"
  }
 }

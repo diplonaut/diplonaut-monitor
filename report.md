@@ -1,31 +1,61 @@
-# Official-source scan, 10 December 2026 07:13 UTC
+# Official-source scan, 11 December 2026 02:09 UTC
 
-22 of 35 sources checked. 2 possible change(s). 13 source(s) unreachable.
+23 of 35 sources checked. 4 possible change(s). 12 source(s) unreachable.
+
+## United Kingdom: Home Office: statements of changes to the Immigration Rules
+Source: https://www.gov.uk/government/collections/immigration-rules-statement-of-changes
++ 10 December 2026
++ Statement of changes to the Immigration Rules: HC 791, 10 December 2026
++ 10 December 2026
++ 10 December 2026
++ 10 December 2026
++ Added the statement of changes to the Immigration Rules: HC 791, 10 December 2026.
 
 ## United States: White House: presidential actions
 Source: https://www.whitehouse.gov/presidential-actions/
-+ Providing An Order Of Succession Within The Department of Justice
-+ December 9, 2026
-- November 16, 2026
++ Protecting Americans from Foreign Extremism
++ December 10, 2026
++ Establishing the National Compact to Defeat Violent Crime
++ December 10, 2026
+- NATIONAL ADOPTION MONTH, 2026
+- November 20, 2026
+- PROTECTING THE EXECUTIVE’S PRIVILEGES AND ENHANCING EFFICIENCIES IN FEDERAL CONTRACTING
+- November 20, 2026
+
+## South Korea: Korean government: student visa money to show
+Source: https://www.korea.kr/news/policyNewsView.do?newsId=148916751
+- 15만 원이 동네 한 바퀴를 돈다
 
 ## Ireland: Department of Justice: press releases
 Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Third Tranche of Basic Income for the Arts Recipients Notified
-+ 10 December 2026;
-+ Minister of State Catherine Ardagh addresses the European Crime Prevention Network
-+ Department of Justice, Home Affairs and Migration;
-+ Statement by the Minister for Defence following the conclusion of the Inquest into the death of Private Seán Rooney
-- Minister Heydon announces €6.45 million Animal Welfare Grants for 93 animal charities nationwide
-- Government agrees a range of actions to address the regulatory and administrative burden faced by businesses
-- Department of the Taoiseach;
-- Tánaiste Simon Harris and Minister James Browne announce increased spending capacity for Local Authorities
-- Department of Finance;
-- Department of Housing, Local Government and Heritage;
++ Minister Byrne welcomes enhanced EU-UK cooperation on call with UK Minister Falconer
++ High-Level Statement from Minister O'Brien on behalf of the European Union and Ireland at COP 31
++ Department of Climate, Energy and the Environment;
++ Minister O'Brien launches Ireland's Roadmap on Transitioning Away from Fossil Fuels at COP31
++ Department of Climate, Energy and the Environment;
++ Tuvalu and Ireland to co-host second International Conference on Transitioning Away from Fossil Fuels
++ Department of Climate, Energy and the Environment;
++ Joint Declaration of the EU on the Cover Decision – COP31
++ Department of Climate, Energy and the Environment;
++ International momentum builds behind Ireland's COP31 Declaration on Surplus Food Sharing and Redistribution
++ Department of Climate, Energy and the Environment;
++ Minister O'Brien chairs final EU Energy and Environment Council meetings of Ireland's EU Presidency
+- Third Tranche of Basic Income for the Arts Recipients Notified
+- Minister of State Catherine Ardagh addresses the European Crime Prevention Network
+- 9 December 2026;
+- Department of Justice, Home Affairs and Migration;
+- Statement by the Minister for Defence following the conclusion of the Inquest into the death of Private Seán Rooney
+- 9 December 2026;
+- Department of Defence;
+- Highly pathogenic avian influenza outbreak confirmed in commercial poultry flock in Co. Cavan
+- 9 December 2026;
+- Department of Agriculture, Food and the Marine;
+- Minister Peter Burke announces appointments to the Boards of National Cultural Institutions
+- 9 December 2026;
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
 - Ministry of Higher Education: fees for non-EU students (https://www.enseignementsup-recherche.gouv.fr/fr/faq-droits-d-inscription-differencies-pour-les-etudiants-extra-communautaires-101557): HTTPError: HTTP Error 403: Forbidden
-- Irish Immigration Service: student finances (https://www.irishimmigration.ie/information-on-student-finances/): TimeoutError: The read operation timed out
 - Study Australia: visa charges (https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-application-charge-increase): HTTPError: HTTP Error 404: Not Found
 - Austrian government: reference rate for means of subsistence (https://www.migration.gv.at/en/service/): HTTPError: HTTP Error 403: Forbidden
 - SIRI: higher education residence permit (https://nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-Education/): URLError: <urlopen error timed out>
