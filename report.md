@@ -1,16 +1,18 @@
-# Official-source scan, 13 December 2026 20:34 UTC
+# Official-source scan, 14 December 2026 09:14 UTC
 
 21 of 35 sources checked. 1 possible change(s). 14 source(s) unreachable.
 
 ## Ireland: Department of Justice: press releases
 Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Statement by Minister McEntee on new Israeli government’s announcement on reopening its Embassy in Ireland
-+ Department of Foreign Affairs and Trade;
-+ Taoiseach announces additional €10 million in funding to UNRWA
-- November Waiting List Figures
-- Department of Health;
-- Sod turned on Walsh Park GAA
-- Department of Culture, Communications and Sport;
++ Minister Lawless announces €4 million boost for cutting-edge skills training in Kildare
++ 14 December 2026;
++ Department of Further and Higher Education, Research, Innovation and Science;
++ Minister Helen McEntee Attends Meeting of EU Foreign Ministers
++ 14 December 2026;
+- Minister Kevin “Boxer” Moran announces funding approval for Minor Flood Mitigation Works and Coastal Protection for Strandhill, County Sligo
+- Office of Public Works;
+- Minister Calleary announces funding of €282,650 over three years for Cill Dara le Gaeilge
+- Department of Rural and Community Development and the Gaeltacht;
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
