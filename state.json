@@ -736,7 +736,7 @@
    "First published.",
    "Contents"
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "uk-student-visa": {
   "fp": "470f844af21ee5b64631b5f8088a3cecd93a702dbfc1dc19651c3a697d4cef0a",
@@ -888,7 +888,7 @@
    "Check if you can extend your visa",
    "If you break the conditions of your visa you may not be able to come to the UK again."
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "ca-funds": {
   "fp": "a900c792ef0dcf6dbd723ea44d1512a6d5eb81c5204774d03415cd48f0302831",
@@ -1056,7 +1056,7 @@
    "Page details",
    "2026-08-28"
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "ca-notices": {
   "fp": "26f458a0c5b97432b6b60ccfb8cab8e9d220179910999d377a128d54cda5b7e5",
@@ -1929,7 +1929,7 @@
    "Page details",
    "2026-12-01"
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "us-fedreg": {
   "since": "2026-09-01",
@@ -1954,9 +1954,10 @@
    "2026-22735",
    "2026-23713",
    "2026-25224",
-   "2026-25257"
+   "2026-25257",
+   "2026-25482"
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "us-wh": {
   "fp": "7b76c9b298678f17d7a9d749a287e32b1f05ce8528559f97281df1d09ae31671",
@@ -2013,7 +2014,7 @@
    "Nominations & Appointments",
    "November 30, 2026"
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "de-funds": {
   "fp": "7a70e64f90f01ac7bc7cc0ec0cfa6b0a3d2aa0e25687e6d45dbfd0028f426876",
@@ -2061,7 +2062,7 @@
    "Mail",
    "nach oben"
   ],
-  "checked": "2026-12-12T10:49:59.901424+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "nl-amounts": {
   "fp": "d490377be6f04888da3a93b2252342f6e5c75bad8267c36418b997d191bbf598",
@@ -2432,7 +2433,7 @@
    "All income requirements:",
    "Income requirements: independent, sustainable and sufficient income"
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "ie-funds": {
   "fp": "33818f97173330a8e045f77d969e0f59af64a14ec0d5f640a3480923443b278e",
@@ -2513,7 +2514,7 @@
    "Master’s Degree",
    "Doctoral Degree."
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "be-funds": {
   "fp": "159e655a6478e86d808af841f22630009eb319964b37343eacf725c32cee500f",
@@ -2626,7 +2627,7 @@
    "Services consulaires",
    "Dans cette section, vous trouverez des informations sur votre inscription, une naissance, comment demander une carte d'identité ..."
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "be-dofi": {
   "fp": "b068b40e5527a27db2918b311d7ab65b72b8e58cafc5a222bc21a0b971e3b9c0",
@@ -2674,7 +2675,7 @@
    "Bijlage 32 Verbintenis tot tenlasteneming (docx)",
    "14.38 KB"
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "au-news": {
   "fp": "dc9bd1b7c93c3ac0dbafe5667d3257d8763546ce959ca8208e767085b19a37dc",
@@ -3474,7 +3475,7 @@
    "Here",
    "you will find our FAQs on entry and residence for third-country students."
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "dk-siri": {
   "fp": "2a351e2ef22eb5114924e27940eec6d58248ab3cb496bb20549b140f2ddce19b",
@@ -3803,7 +3804,7 @@
   "checked": "2026-12-13T03:29:24.979682+00:00"
  },
  "se-he": {
-  "fp": "7b17f82cbe98ebd846db823572c6f9127835594278b788445ef7fc20924f92d7",
+  "fp": "0f3df6165241c543c477b4a00f011976b43367a470ce994ef1cc540898bf25fa",
   "lines": [
    "You want to apply",
    "Higher education",
@@ -4174,6 +4175,7 @@
    "You want to apply – Long-term residents in another EU country",
    "If your family wants to move to Sweden with you",
    "If any of your family members also want to apply for a residence permit, they can do so at the same time as you. “Family members” are considered to include spouses, registered partners, cohabiting partners, and children under the age of 18.",
+   "If your spouse, registered partner, or cohabiting partner wants to move to Sweden with you, you must both be over 21 years old. Exceptions can only be made if there are special grounds, for example, if you have children together.",
    "If anyone in your family decides later that they want to move to Sweden to join you, they must submit their own application retroactively.",
    "You want to apply – Family who want to apply afterwards",
    "For how long can I be granted a residence permit?",
@@ -4543,7 +4545,7 @@
    "New rules for researchers and doctoral students",
    "The Swedish Parliament has decided on new rules for researchers and doctoral students. The rules mean, among other things, that doctoral students with a hosting agreement can receive a residence permit for research, that it will be easier to receive a permanent residence permit, and that you can apply for another permit in Sweden in more situations."
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "jp-work": {
   "fp": "bb98290744fe5ba408a983434cef6366215de342202e459b20655b5eaee4e7b7",
@@ -4745,7 +4747,7 @@
    "正しく表示されない場合は、最新バージョンをご利用ください。",
    "ページトップ"
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "kr-funds": {
   "fp": "b133f15bb4380cbefba7270e18a04178d1ea1aca19ee5de538972667a15cde7e",
@@ -4844,13 +4846,13 @@
   "au-news",
   "ch-entry",
   "ch-media",
-  "de-aa-news",
   "de-daad-news",
-  "de-funds",
   "dk-siri",
   "dk-work",
   "fr-campusfrance-actu",
   "fr-fees",
+  "kr-d10",
+  "kr-funds",
   "se-mv-news",
   "us-dos"
  ],
@@ -4965,7 +4967,7 @@
   "checked": "2026-11-10T05:06:10.346348+00:00"
  },
  "nl-news": {
-  "fp": "2a14a586882970a9a0464ba3b8487a7c9dac9bf02f2111212b15ddf6bc35d0a6",
+  "fp": "1a2404c95e65f1f398f0b68304b99c826f9a3dca3d6069b5e0c8190eae87e64c",
   "lines": [
    "News",
    "Filter",
@@ -4975,7 +4977,7 @@
    "Dutch citizenship",
    "Family (5)",
    "Family",
-   "Asylum (23)",
+   "Asylum (24)",
    "Asylum",
    "Economics (25)",
    "Economics",
@@ -5021,7 +5023,7 @@
    "Dutch citizenship",
    "Family (5)",
    "Family",
-   "Asylum (23)",
+   "Asylum (24)",
    "Asylum",
    "Economics (25)",
    "Economics",
@@ -5029,7 +5031,7 @@
    "General",
    "Show results"
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "au-news-listing": {
   "fp": "dc9fb296d6395455963ab6db2f24afe681179366884c325b3cf9fa453a03601b",
@@ -5097,7 +5099,7 @@
    "Footer content",
    "arrow_upward"
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "de-aa-news": {
   "fp": "8dde0b82460792f28e98a659427fa1d4e410a792e93f588d3a5e390a2141852a",
@@ -5113,10 +5115,10 @@
    "Mail",
    "Top of page"
   ],
-  "checked": "2026-12-12T10:49:59.901424+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "ie-doj-press": {
-  "fp": "b21a6521ef13af44298d6eb1fb43d18f64c963146efb267171959ed7206f4333",
+  "fp": "089dfbb039aae00bacbeb7be9680fbab664ed9cc49e4494c9061a773f8054bd8",
   "lines": [
    "Did you find what you were looking for?",
    "Find what you were looking for?",
@@ -5128,46 +5130,45 @@
    "search",
    "100 results",
    "with category",
-   "Minister Lawless announces €4 million boost for cutting-edge skills training in Kildare",
+   "Minister Byrne to chair final EU General Affairs Council of the Irish Presidency",
+   "15 December 2026;",
+   "Department of Foreign Affairs and Trade;",
+   "Press release",
+   "Montenegro and Albania to make further progress on EU path under Irish Presidency",
+   "15 December 2026;",
+   "Department of Foreign Affairs and Trade;",
+   "Press release",
+   "Minister for Justice Jim O’Callaghan welcomes progress on ‘Operation Moonridge’. Garda operation to remove non-Irish national sex offenders from the State.",
+   "14 December 2026;",
+   "Department of Justice, Home Affairs and Migration;",
+   "Press release",
+   "Statement by the Minister for Justice, Home Affairs and Migration Jim O’Callaghan",
+   "14 December 2026;",
+   "Department of Justice, Home Affairs and Migration;",
+   "Press release",
+   "Ministers McEntee and O’Callaghan welcome adoption of new EU sanctions regime targeting people smugglers and organised crime",
+   "14 December 2026;",
+   "Department of Foreign Affairs and Trade;",
+   "Press release",
+   "Minister Calleary announces the purchase of the old Primary School in Ballylinan by Laois County Council",
+   "14 December 2026;",
+   "Department of Rural and Community Development and the Gaeltacht;",
+   "Press release",
+   "Winter Solstice at Brú na Bóinne, Co. Meath – what you need to know",
+   "14 December 2026;",
+   "Office of Public Works;",
+   "Press release",
+   "Minister Lawless: Creativity and critical thinking more important than ever in the age of AI",
    "14 December 2026;",
    "Department of Further and Higher Education, Research, Innovation and Science;",
    "Press release",
-   "Minister Helen McEntee Attends Meeting of EU Foreign Ministers",
+   "Minister Browne announces extra €58m for Land Acquisition Fund",
    "14 December 2026;",
-   "Department of Foreign Affairs and Trade;",
+   "Department of Housing, Local Government and Heritage;",
    "Press release",
-   "Statement by Minister McEntee on new Israeli government’s announcement on reopening its Embassy in Ireland",
-   "13 December 2026;",
-   "Department of Foreign Affairs and Trade;",
-   "Press release",
-   "Taoiseach announces additional €10 million in funding to UNRWA",
-   "13 December 2026;",
-   "Department of the Taoiseach;",
-   "Press release",
-   "Taoiseach Micheál Martin to attend the G20 Leaders’ Summit in Miami, Florida",
-   "13 December 2026;",
-   "Department of the Taoiseach;",
-   "Press release",
-   "Minister Naughton publishes updated guidance on AI in schools",
-   "11 December 2026;",
-   "Department of Education and Youth;",
-   "Press release",
-   "Minister Jim O’Callaghan addresses the European Judicial Network in Civil and Commercial Matters",
-   "11 December 2026;",
-   "Department of Justice, Home Affairs and Migration;",
-   "Press release",
-   "Minister Jim O'Callaghan opens new north Dublin refuge",
-   "11 December 2026;",
-   "Department of Justice, Home Affairs and Migration;",
-   "Press release",
-   "Tánaiste Simon Harris and Minister Darragh O’Brien launch public consultation on the development of Sustainable Aviation Fuel",
-   "11 December 2026;",
-   "Department of Finance;",
-   "Department of Transport;",
-   "Press release",
-   "Minister Heydon announces commencement of 2026 Organic Farming Scheme Payments",
-   "11 December 2026;",
-   "Department of Agriculture, Food and the Marine;",
+   "Minister Moran and Minister O'Callaghan welcome latest Garda developments in Sligo town",
+   "14 December 2026;",
+   "Office of Public Works;",
    "Press release",
    "Filters",
    "Categories",
@@ -5367,7 +5368,7 @@
    "Clear filters",
    "Apply filters"
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "jp-isa-press": {
   "fp": "28446b32d4777aa0a8bfb2f05923caa1da3fbc425d3e165096d7e8f50cf9701f",
@@ -5520,7 +5521,7 @@
    "に掲載しております。",
    "ページトップ"
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "jp-jasso": {
   "fp": "502f62df7b3982d1d72990e50882d22d5b4c93569a8d366447682ec9b2281d09",
@@ -5595,7 +5596,7 @@
    "View all",
    "Search"
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  },
  "us-sits": {
   "fp": "048487b445e04d80506e00b65a9b42163160fe8ff8c3500c099df10f9139670c",
@@ -5821,6 +5822,6 @@
    "for information about upcoming SEVIS releases.",
    "Guidance documents help the public understand how U.S. Immigration and Customs Enforcement (ICE) administers its statutory and regulatory authorities. In general, guidance documents lack the force and effect of law, except as authorized by law or as incorporated into a contract."
   ],
-  "checked": "2026-12-14T09:14:54.525012+00:00"
+  "checked": "2026-12-15T09:05:50.195132+00:00"
  }
 }
