@@ -1,50 +1,47 @@
-# Official-source scan, 16 December 2026 05:22 UTC
+# Official-source scan, 16 December 2026 16:27 UTC
 
 21 of 35 sources checked. 3 possible change(s). 14 source(s) unreachable.
 
-## United Kingdom: Home Office: statements of changes to the Immigration Rules
-Source: https://www.gov.uk/government/collections/immigration-rules-statement-of-changes
-+ 15 December 2026
+## South Korea: Korean government: student visa money to show
+Source: https://www.korea.kr/news/policyNewsView.do?newsId=148916751
++ "이제는 내가 살게"…월 15만 원 기본소득이 바꾼 옥천의 일상
 
-## United States: White House: presidential actions
-Source: https://www.whitehouse.gov/presidential-actions/
-+ Doral Declaration
-+ December 15, 2026
-+ The Trump Route for International Peace and Prosperity Accords Declaration
-+ December 15, 2026
-- Nominations Sent to the Senate
-- Nominations & Appointments
-- December 3, 2026
-- Nominations Sent to the Senate
-- Nominations & Appointments
-- November 30, 2026
+## Netherlands: IND: news
+Source: https://ind.nl/en/news
++ 62 messages
++ Fees and required amounts for 2027 known
++ From 1 January 2027, new fees will apply. Fees are the costs of applications for residency in the Netherlands. The IND adjusts these fees every year as prices and wages rise. This year, the fees will increase by 3.6 percent.
++ 16 December 2026
+- 61 messages
+- The 23 July edition of the Business Newsletter is online
+- 23 July 2026
 
 ## Ireland: Department of Justice: press releases
 Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Minister Byrne to address final European Parliament plenary of Irish EU Presidency
-+ 16 December 2026;
-+ Taoiseach Micheál Martin attending meeting of the European Council
-+ 16 December 2026;
-+ Department of the Taoiseach;
-+ Minister Naughton announces further measures to strengthen Senior Cycle Redevelopment
-+ Department of Education and Youth;
-+ Government outlines further measures to support businesses impacted by COVID-19
-+ Department of Finance;
-+ Department of Agriculture, Food and the Marine; Department of Housing, Local Government and Heritage; Department of Enterprise, Tourism and Employment; Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation;
-+ Minister Heydon announces recruitment campaign for independent Agriculture Appeals Review Panel
-+ Department of Agriculture, Food and the Marine;
-- Minister Byrne to chair final EU General Affairs Council of the Irish Presidency
-- Montenegro and Albania to make further progress on EU path under Irish Presidency
-- Minister for Justice Jim O’Callaghan welcomes progress on ‘Operation Moonridge’. Garda operation to remove non-Irish national sex offenders from the State.
-- 14 December 2026;
-- Department of Justice, Home Affairs and Migration;
-- Statement by the Minister for Justice, Home Affairs and Migration Jim O’Callaghan
-- 14 December 2026;
-- Department of Justice, Home Affairs and Migration;
-- Ministers McEntee and O’Callaghan welcome adoption of new EU sanctions regime targeting people smugglers and organised crime
-- 14 December 2026;
-- Minister Calleary announces the purchase of the old Primary School in Ballylinan by Laois County Council
-- 14 December 2026;
++ Government approves Climate Action Plan 2026/2027
++ Department of Climate, Energy and the Environment;
++ New legislation will address urgent road safety measures
++ Department of Transport;
++ Minister O’Brien secures Government approval for revised biomethane support within the Renewable Heat Obligation (RHO) Bill
++ Department of Climate, Energy and the Environment;
++ Government announces investment in redevelopment of Centre Culturel Irlandais, Paris
++ Government Designates Second Round of Projects and Programmes as Critical Infrastructure and Publishes New Framework to Accelerate Project Specific Legislation
++ Minister Burke signs order to assign the Comptroller and Auditor General as auditor of RTÉ
++ New Ambassadors present Credentials, 16 December 2026
++ Minister Collins encourages consumers to support Irish fruit and vegetable growers this Christmas
++ Ministers welcome passage of National Vehicle and Driver File Bill, addressing key road safety measures
+- Minister Byrne to address final European Parliament plenary of Irish EU Presidency
+- Taoiseach Micheál Martin attending meeting of the European Council
+- Minister Naughton announces further measures to strengthen Senior Cycle Redevelopment
+- 15 December 2026;
+- Department of Education and Youth;
+- Government outlines further measures to support businesses impacted by COVID-19
+- 15 December 2026;
+- Department of Finance;
+- Department of Agriculture, Food and the Marine; Department of Housing, Local Government and Heritage; Department of Enterprise, Tourism and Employment; Department of Public Expenditure, Infrastructure, Public Service Reform and Digitalisation;
+- Minister Heydon announces recruitment campaign for independent Agriculture Appeals Review Panel
+- 15 December 2026;
+- Ireland’s first-ever Major International Sports Events Policy and Strategy Framework published
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
@@ -54,12 +51,12 @@ Source: https://www.gov.ie/en/department-of-justice/press-releases/
 - Austrian government: reference rate for means of subsistence (https://www.migration.gv.at/en/service/): HTTPError: HTTP Error 403: Forbidden
 - SIRI: higher education residence permit (https://nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-Education/): URLError: <urlopen error timed out>
 - SIRI: work permits for students (https://nyidanmark.dk/en-GB/Words-and-concepts/SIRI/Work-permits-for-students-in-higher-educational-programmes): URLError: <urlopen error timed out>
-- Ministry of Justice: job-seeker visa (D-10) (https://www.immigration.go.kr/bbs/moj/189/601114/artclView.do): URLError: <urlopen error timed out>
+- Swedish Migration Agency: higher education studies (https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education): URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
 - State Secretariat for Migration (SEM): press releases (https://www.sem.admin.ch/sem/en/home/sem/medien.html): HTTPError: HTTP Error 404: Not Found
 - State Secretariat for Migration (SEM): entry, residence and working (https://www.sem.admin.ch/sem/en/home/themen.html): HTTPError: HTTP Error 404: Not Found
 - Campus France: news (covers Bienvenue en France label updates) (https://www.campusfrance.org/en/actu): HTTPError: HTTP Error 404: Not Found
 - Department of Home Affairs: newsroom (https://www.homeaffairs.gov.au/news-media): HTTPError: HTTP Error 403: Forbidden
-- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): HTTPError: HTTP Error 403: Forbidden
-- Migrationsverket: news archive (https://www.migrationsverket.se/English/About-the-Migration-Agency/Press-and-news/News-archive.html): HTTPError: HTTP Error 404: 
+- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): HTTPError: HTTP Error 404: Not Found
+- Migrationsverket: news archive (https://www.migrationsverket.se/English/About-the-Migration-Agency/Press-and-news/News-archive.html): URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
 
 Verify each change on the official page before updating the comparator.
