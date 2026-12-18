@@ -1,9 +1,9 @@
 {
- "last_scan_utc": "2026-12-18T04:20Z",
+ "last_scan_utc": "2026-12-18T11:44Z",
  "sources_total": 35,
  "sources_ok": 23,
  "sources_failed": 12,
- "pending_changes": 1,
+ "pending_changes": 2,
  "new_failures": 0,
  "fx_date": "2026-12-17",
  "destinations": [
