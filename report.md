@@ -1,14 +1,11 @@
-# Official-source scan, 19 December 2026 02:59 UTC
+# Official-source scan, 19 December 2026 08:56 UTC
 
-23 of 35 sources checked. 1 possible change(s). 12 source(s) unreachable.
-
-## South Korea: Korean government: student visa money to show
-Source: https://www.korea.kr/news/policyNewsView.do?newsId=148916751
-- "이제는 내가 살게"…월 15만 원 기본소득이 바꾼 옥천의 일상
+22 of 35 sources checked. 0 possible change(s). 13 source(s) unreachable.
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
 - Ministry of Higher Education: fees for non-EU students (https://www.enseignementsup-recherche.gouv.fr/fr/faq-droits-d-inscription-differencies-pour-les-etudiants-extra-communautaires-101557): HTTPError: HTTP Error 403: Forbidden
+- Federal Foreign Office: proof of funds (https://quito.diplo.de/ec-de/service/05-visaeinreise/2433880-2433880): TimeoutError: The read operation timed out
 - Irish Immigration Service: student finances (https://www.irishimmigration.ie/information-on-student-finances/): HTTPError: HTTP Error 403: Forbidden
 - Study Australia: visa charges (https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-application-charge-increase): HTTPError: HTTP Error 404: Not Found
 - Austrian government: reference rate for means of subsistence (https://www.migration.gv.at/en/service/): HTTPError: HTTP Error 403: Forbidden
@@ -17,7 +14,7 @@ Source: https://www.korea.kr/news/policyNewsView.do?newsId=148916751
 - State Secretariat for Migration (SEM): entry, residence and working (https://www.sem.admin.ch/sem/en/home/themen.html): HTTPError: HTTP Error 404: Not Found
 - Campus France: news (covers Bienvenue en France label updates) (https://www.campusfrance.org/en/actu): HTTPError: HTTP Error 404: Not Found
 - Department of Home Affairs: newsroom (https://www.homeaffairs.gov.au/news-media): HTTPError: HTTP Error 403: Forbidden
-- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): HTTPError: HTTP Error 403: Forbidden
+- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): HTTPError: HTTP Error 503: Service Unavailable
 - Migrationsverket: news archive (https://www.migrationsverket.se/English/About-the-Migration-Agency/Press-and-news/News-archive.html): URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
 
 Verify each change on the official page before updating the comparator.

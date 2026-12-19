@@ -1,10 +1,10 @@
 {
- "last_scan_utc": "2026-12-19T02:59Z",
+ "last_scan_utc": "2026-12-19T08:56Z",
  "sources_total": 35,
- "sources_ok": 23,
- "sources_failed": 12,
- "pending_changes": 1,
- "new_failures": 0,
+ "sources_ok": 22,
+ "sources_failed": 13,
+ "pending_changes": 0,
+ "new_failures": 1,
  "fx_date": "2026-12-18",
  "destinations": [
   "Australia",
