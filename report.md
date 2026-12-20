@@ -1,6 +1,13 @@
-# Official-source scan, 20 December 2026 08:51 UTC
+# Official-source scan, 20 December 2026 14:56 UTC
 
-19 of 35 sources checked. 0 possible change(s). 16 source(s) unreachable.
+21 of 35 sources checked. 1 possible change(s). 14 source(s) unreachable.
+
+## Ireland: Department of Justice: press releases
+Source: https://www.gov.ie/en/department-of-justice/press-releases/
++ Minister Murnane O’Connor and the Chief Medical Officer publish the 2026 Healthy Ireland Survey Report
++ 20 December 2026;
++ Department of Health;
+- OPW launches Public Consultation for the future use of the GPO Complex
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
@@ -10,14 +17,12 @@
 - Study Australia: visa charges (https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-application-charge-increase): HTTPError: HTTP Error 404: Not Found
 - Austrian government: reference rate for means of subsistence (https://www.migration.gv.at/en/service/): HTTPError: HTTP Error 403: Forbidden
 - Swedish Migration Agency: higher education studies (https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education): URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
-- Korean government: student visa money to show (https://www.korea.kr/news/policyNewsView.do?newsId=148916751): URLError: <urlopen error timed out>
-- Ministry of Justice: job-seeker visa (D-10) (https://www.immigration.go.kr/bbs/moj/189/601114/artclView.do): URLError: <urlopen error timed out>
 - State Secretariat for Migration (SEM): press releases (https://www.sem.admin.ch/sem/en/home/sem/medien.html): HTTPError: HTTP Error 404: Not Found
 - State Secretariat for Migration (SEM): entry, residence and working (https://www.sem.admin.ch/sem/en/home/themen.html): HTTPError: HTTP Error 404: Not Found
 - Campus France: news (covers Bienvenue en France label updates) (https://www.campusfrance.org/en/actu): HTTPError: HTTP Error 404: Not Found
 - Department of Home Affairs: newsroom (https://www.homeaffairs.gov.au/news-media): HTTPError: HTTP Error 403: Forbidden
 - Federal Foreign Office: newsroom (https://www.auswaertiges-amt.de/en/newsroom): HTTPError: HTTP Error 400: Bad Request
-- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): HTTPError: HTTP Error 503: Service Unavailable
+- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): HTTPError: HTTP Error 403: Forbidden
 - Migrationsverket: news archive (https://www.migrationsverket.se/English/About-the-Migration-Agency/Press-and-news/News-archive.html): URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
 
 Verify each change on the official page before updating the comparator.
