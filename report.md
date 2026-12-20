@@ -1,13 +1,6 @@
-# Official-source scan, 20 December 2026 14:56 UTC
+# Official-source scan, 20 December 2026 18:59 UTC
 
-21 of 35 sources checked. 1 possible change(s). 14 source(s) unreachable.
-
-## Ireland: Department of Justice: press releases
-Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Minister Murnane O’Connor and the Chief Medical Officer publish the 2026 Healthy Ireland Survey Report
-+ 20 December 2026;
-+ Department of Health;
-- OPW launches Public Consultation for the future use of the GPO Complex
+19 of 35 sources checked. 0 possible change(s). 16 source(s) unreachable.
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
@@ -16,6 +9,8 @@ Source: https://www.gov.ie/en/department-of-justice/press-releases/
 - Irish Immigration Service: student finances (https://www.irishimmigration.ie/information-on-student-finances/): HTTPError: HTTP Error 403: Forbidden
 - Study Australia: visa charges (https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-application-charge-increase): HTTPError: HTTP Error 404: Not Found
 - Austrian government: reference rate for means of subsistence (https://www.migration.gv.at/en/service/): HTTPError: HTTP Error 403: Forbidden
+- SIRI: higher education residence permit (https://nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-Education/): URLError: <urlopen error timed out>
+- SIRI: work permits for students (https://nyidanmark.dk/en-GB/Words-and-concepts/SIRI/Work-permits-for-students-in-higher-educational-programmes): URLError: <urlopen error timed out>
 - Swedish Migration Agency: higher education studies (https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education): URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)>
 - State Secretariat for Migration (SEM): press releases (https://www.sem.admin.ch/sem/en/home/sem/medien.html): HTTPError: HTTP Error 404: Not Found
 - State Secretariat for Migration (SEM): entry, residence and working (https://www.sem.admin.ch/sem/en/home/themen.html): HTTPError: HTTP Error 404: Not Found
