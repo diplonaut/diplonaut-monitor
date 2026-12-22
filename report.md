@@ -1,12 +1,36 @@
-# Official-source scan, 22 December 2026 09:40 UTC
+# Official-source scan, 22 December 2026 18:28 UTC
 
-18 of 35 sources checked. 1 possible change(s). 17 source(s) unreachable.
+22 of 35 sources checked. 2 possible change(s). 13 source(s) unreachable.
+
+## United States: Removal of Regulations Relating to the Irish Peace Process Cultural Exchange and Training Program
+Source: https://www.federalregister.gov/documents/2026/12/22/2026-26100/removal-of-regulations-relating-to-the-irish-peace-process-cultural-exchange-and-training-program
 
 ## Ireland: Department of Justice: press releases
 Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Minister McEntee and Minister of State Richmond announce additional humanitarian assistance for Sudan
-+ Department of Foreign Affairs and Trade;
-- Ministers Burke and McConalogue outline key achievements during Ireland’s Presidency of the European Union
++ Dublin Castle re-opens to visitors
++ New Contraception Prescribing Service to commence in 2027
++ Department of Health;
++ Launch of Redeveloped Cross-Border Employment Website
++ Department of Social Protection;
++ Joint Statement by Cork County Council and the Office of Public Works Midleton Flood Relief Scheme
++ Ministers, CMO and CNO urge people to get their flu and COVID-19 vaccines this winter
++ Department of Health;
++ Minister for Health announces the commencement of work on Ireland’s next National Cancer Strategy
++ Department of Health;
++ Minister McEntee and Minister Byrne announce ‘EU and Me’ competition winners
++ Minister Jack Chambers and Tánaiste Simon Harris welcome €196 million in EU Recovery and Resilience Facility funding as Ireland delivers further milestones under the National Recovery and Resilience Plan
+- Minister McEntee and Minister of State Richmond announce additional humanitarian assistance for Sudan
+- Minister Browne publishes new whole-of-government framework to prevent homelessness
+- Department of Housing, Local Government and Heritage;
+- Minister O’Sullivan launches public consultation for Ireland’s draft Water Action Plan 2028 – 2033
+- 21 December 2026;
+- Department of Housing, Local Government and Heritage;
+- €5.2 million Dormant Accounts to help children and young people thrive through education and youth services
+- 21 December 2026;
+- Department of Education and Youth;
+- Important dates for actions in Agri-Climate Rural Environment Scheme (ACRES)
+- 21 December 2026;
+- Department of Agriculture, Food and the Marine;
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
@@ -15,10 +39,6 @@ Source: https://www.gov.ie/en/department-of-justice/press-releases/
 - Irish Immigration Service: student finances (https://www.irishimmigration.ie/information-on-student-finances/): HTTPError: HTTP Error 403: Forbidden
 - Study Australia: visa charges (https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-application-charge-increase): HTTPError: HTTP Error 404: Not Found
 - Austrian government: reference rate for means of subsistence (https://www.migration.gv.at/en/service/): HTTPError: HTTP Error 403: Forbidden
-- SIRI: higher education residence permit (https://nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-Education/): URLError: <urlopen error timed out>
-- SIRI: work permits for students (https://nyidanmark.dk/en-GB/Words-and-concepts/SIRI/Work-permits-for-students-in-higher-educational-programmes): URLError: <urlopen error timed out>
-- Korean government: student visa money to show (https://www.korea.kr/news/policyNewsView.do?newsId=148916751): URLError: <urlopen error timed out>
-- Ministry of Justice: job-seeker visa (D-10) (https://www.immigration.go.kr/bbs/moj/189/601114/artclView.do): URLError: <urlopen error timed out>
 - State Secretariat for Migration (SEM): press releases (https://www.sem.admin.ch/sem/en/home/sem/medien.html): HTTPError: HTTP Error 404: Not Found
 - State Secretariat for Migration (SEM): entry, residence and working (https://www.sem.admin.ch/sem/en/home/themen.html): HTTPError: HTTP Error 404: Not Found
 - Campus France: news (covers Bienvenue en France label updates) (https://www.campusfrance.org/en/actu): HTTPError: HTTP Error 404: Not Found
