@@ -1,19 +1,33 @@
-# Official-source scan, 23 December 2026 09:20 UTC
+# Official-source scan, 23 December 2026 18:22 UTC
 
 18 of 35 sources checked. 1 possible change(s). 17 source(s) unreachable.
 
 ## Ireland: Department of Justice: press releases
 Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Childminders to be able to earn up to €20,000 free from Income Tax and USC from January – Tánaiste
-+ 23 December 2026;
-+ Department of Finance;
-+ Minister Lawless announces next phase of Student Accommodation Programme with potential to deliver up to 1,531 additional student beds
-+ 23 December 2026;
-+ Department of Further and Higher Education, Research, Innovation and Science;
-- Government nominates three new members of the High Court
-- Department of the Taoiseach;
-- Minister O’Brien announces new Chair of the Board of Transport Infrastructure Ireland
-- Department of Transport;
++ Minister Butler encourages people to look after their mental health and reach out for support this Christmas
++ Minister Heydon confirms stallion inspections to take place in spring 2027
++ Department of Agriculture, Food and the Marine;
++ Discover OPW sites across Dublin between Christmas and New Year
++ Minister Jim O'Callaghan announces major progress in €2.18 billion Justice sector investment programme
++ Department of Justice, Home Affairs and Migration;
++ Minister Naughton puts young people’s views at heart of new guidance for student councils
++ Department of Education and Youth;
++ Minister of State Robert Troy TD appoints members to the Digital Assets Industry Group
++ Government publishes National Strategic Risk Assessment 2026 outlining top strategic risks facing Ireland
++ Department of the Taoiseach;
++ Minister Heydon announces extension to closing date for Organic Processing Investment Grant (OPIG) Scheme 2027
+- Dublin Castle re-opens to visitors
+- 22 December 2026;
+- New Contraception Prescribing Service to commence in 2027
+- 22 December 2026;
+- Launch of Redeveloped Cross-Border Employment Website
+- 22 December 2026;
+- Department of Social Protection;
+- Joint Statement by Cork County Council and the Office of Public Works Midleton Flood Relief Scheme
+- 22 December 2026;
+- Ministers, CMO and CNO urge people to get their flu and COVID-19 vaccines this winter
+- 22 December 2026;
+- Minister for Health announces the commencement of work on Ireland’s next National Cancer Strategy
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
