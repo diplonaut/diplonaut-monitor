@@ -736,7 +736,7 @@
    "First published.",
    "Contents"
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "uk-student-visa": {
   "fp": "470f844af21ee5b64631b5f8088a3cecd93a702dbfc1dc19651c3a697d4cef0a",
@@ -888,7 +888,7 @@
    "Check if you can extend your visa",
    "If you break the conditions of your visa you may not be able to come to the UK again."
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "ca-funds": {
   "fp": "a900c792ef0dcf6dbd723ea44d1512a6d5eb81c5204774d03415cd48f0302831",
@@ -1056,14 +1056,16 @@
    "Page details",
    "2026-08-28"
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "ca-notices": {
-  "fp": "bb0f1de46bc6bb82db2549147884c1ebfc0447af91a80081f3b174467865ea5e",
+  "fp": "98dfa1f8616fc1f201335972c34d38f2362cb19c5473c393e8270c7ad3507ab8",
   "lines": [
    "Notices",
    ":",
    "Immigration, Refugees and Citizenship Canada",
+   "Notice – Canada extends temporary measure to support workers and employers in Quebec",
+   "December 23, 2026",
    "Notice – Canada is taking steps to responsibly manage our resettlement programs",
    "December 18, 2026",
    "Notice – 2027 provincial and territorial allocations under the international student cap",
@@ -1929,9 +1931,9 @@
    "Features",
    "Subscribe to receive IRCC news",
    "Page details",
-   "2026-12-18"
+   "2026-12-23"
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "us-fedreg": {
   "since": "2026-09-01",
@@ -1961,12 +1963,22 @@
    "2026-25675",
    "2026-26100"
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "us-wh": {
-  "fp": "1507bfbe69d462b8ce6fbf3f9b4729c5fb84fe4a9c51f2b074f7f70eaf0f6b9d",
+  "fp": "d4994a1a39fc02a1c4a8bba63824cf6dedd8c679df941cb512df5100f8da6686",
   "lines": [
    "Presidential Actions",
+   "Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research",
+   "Presidential Actions",
+   ",",
+   "Presidential Memoranda",
+   "December 23, 2026",
+   "PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM",
+   "Presidential Actions",
+   ",",
+   "Executive Orders",
+   "December 23, 2026",
    "ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES",
    "Presidential Actions",
    ",",
@@ -2006,19 +2018,9 @@
    "Presidential Actions",
    ",",
    "Executive Orders",
-   "December 10, 2026",
-   "Providing An Order Of Succession Within The Department of Justice",
-   "Presidential Actions",
-   ",",
-   "Executive Orders",
-   "December 9, 2026",
-   "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
-   "Presidential Actions",
-   ",",
-   "Proclamations",
-   "December 4, 2026"
+   "December 10, 2026"
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "de-funds": {
   "fp": "7a70e64f90f01ac7bc7cc0ec0cfa6b0a3d2aa0e25687e6d45dbfd0028f426876",
@@ -2437,7 +2439,7 @@
    "All income requirements:",
    "Income requirements: independent, sustainable and sufficient income"
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "ie-funds": {
   "fp": "33818f97173330a8e045f77d969e0f59af64a14ec0d5f640a3480923443b278e",
@@ -2631,7 +2633,7 @@
    "Services consulaires",
    "Dans cette section, vous trouverez des informations sur votre inscription, une naissance, comment demander une carte d'identité ..."
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "be-dofi": {
   "fp": "b068b40e5527a27db2918b311d7ab65b72b8e58cafc5a222bc21a0b971e3b9c0",
@@ -2679,7 +2681,7 @@
    "Bijlage 32 Verbintenis tot tenlasteneming (docx)",
    "14.38 KB"
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "au-news": {
   "fp": "dc9bd1b7c93c3ac0dbafe5667d3257d8763546ce959ca8208e767085b19a37dc",
@@ -3479,7 +3481,7 @@
    "Here",
    "you will find our FAQs on entry and residence for third-country students."
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "dk-siri": {
   "fp": "2a351e2ef22eb5114924e27940eec6d58248ab3cb496bb20549b140f2ddce19b",
@@ -3788,7 +3790,7 @@
    "Last updated 01-10-2026 - Published by: SIRI",
    "-->"
   ],
-  "checked": "2026-12-23T00:52:13.287578+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "dk-work": {
   "fp": "d6e34326d51ac87b4f856e6aeb3cb32bafd2d9b3a1565ebd53b19645845306df",
@@ -3805,7 +3807,7 @@
    "Send link",
    "Last updated 09-09-2026 - Published by: SIRI"
   ],
-  "checked": "2026-12-23T00:52:13.287578+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "se-he": {
   "fp": "0f3df6165241c543c477b4a00f011976b43367a470ce994ef1cc540898bf25fa",
@@ -4549,7 +4551,7 @@
    "New rules for researchers and doctoral students",
    "The Swedish Parliament has decided on new rules for researchers and doctoral students. The rules mean, among other things, that doctoral students with a hosting agreement can receive a residence permit for research, that it will be easier to receive a permanent residence permit, and that you can apply for another permit in Sweden in more situations."
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "jp-work": {
   "fp": "bb98290744fe5ba408a983434cef6366215de342202e459b20655b5eaee4e7b7",
@@ -4751,10 +4753,10 @@
    "正しく表示されない場合は、最新バージョンをご利用ください。",
    "ページトップ"
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "kr-funds": {
-  "fp": "f0c7ad6485e21473ee87a03bf8cf55393e41276127e0c576ba5f2983ad3fefb0",
+  "fp": "b133f15bb4380cbefba7270e18a04178d1ea1aca19ee5de538972667a15cde7e",
   "lines": [
    "유학생 비자 발급시 재정능력 심사 완화…시간제 취업도 허용",
    "법무부, 외국인 유학생 비자제도 개선…다음달 3일부터 시행",
@@ -4776,10 +4778,9 @@
    "기존에는 유학생이 통상 학생이 할 수 있는 아르바이트 수준의 단순노무 분야에만 취업할 수 있었으나 전공 분야에 전문성을 쌓고 국내 취업을 준비하는 데 도움이 될 것으로 보인다.",
    "이 밖에 유학생이 법령에 따라 의무로 규정된 현장실습, 교육부 고시에 따른 ‘표준 현장실습학기제’에 참여하는 경우에는 시간제 취업 허가를 받지 않아도 내국인 학생과 동일한 실습 기회를 부여받게 된다.",
    "법무부는 “앞으로도 관계부처 및 대학과 지속으로 협력해 우수 유학생 유치를 지원하면서도, 유학 제도가 불법 체류·불법 취업의 통로로 악용되지 않도록 적정한 체류 관리를 통한 유학생의 질적 성장을 위해 노력하겠다”고 밝혔다.",
-   "다음 각 호의 어느 하나에 해당하는 자는 500만원 이하의 벌금에 처한다.",
-   "15만 원 중 딱 1,000원 남긴 고수의 찐사용기"
+   "다음 각 호의 어느 하나에 해당하는 자는 500만원 이하의 벌금에 처한다."
   ],
-  "checked": "2026-12-23T00:52:13.287578+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "kr-d10": {
   "fp": "dba56bcdb5143c5c510b527c8186e5ba9ad4ec1d50327ee71a9526d3f741633d",
@@ -4843,7 +4844,7 @@
    "공공누리 AI유형(출처표시)",
    "\" 조건에 따라 누구나 이용할 수 있습니다."
   ],
-  "checked": "2026-12-23T00:52:13.287578+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "_failed": [
   "at-funds",
@@ -4852,15 +4853,10 @@
   "ch-entry",
   "ch-media",
   "de-aa-news",
-  "de-daad-news",
   "de-funds",
-  "dk-siri",
-  "dk-work",
   "fr-campusfrance-actu",
   "fr-fees",
   "ie-funds",
-  "kr-d10",
-  "kr-funds",
   "se-mv-news",
   "us-dos"
  ],
@@ -5039,7 +5035,7 @@
    "General",
    "Show results"
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "au-news-listing": {
   "fp": "dc9fb296d6395455963ab6db2f24afe681179366884c325b3cf9fa453a03601b",
@@ -5107,7 +5103,7 @@
    "Footer content",
    "arrow_upward"
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "de-aa-news": {
   "fp": "8dde0b82460792f28e98a659427fa1d4e410a792e93f588d3a5e390a2141852a",
@@ -5376,7 +5372,7 @@
    "Clear filters",
    "Apply filters"
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "jp-isa-press": {
   "fp": "28446b32d4777aa0a8bfb2f05923caa1da3fbc425d3e165096d7e8f50cf9701f",
@@ -5529,7 +5525,7 @@
    "に掲載しております。",
    "ページトップ"
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "jp-jasso": {
   "fp": "4a6288fefd391f03b420d1fc814a34c23bdd014a4ef5355d3b8a2ab83fff254d",
@@ -5604,7 +5600,7 @@
    "View all",
    "Search"
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  },
  "us-sits": {
   "fp": "048487b445e04d80506e00b65a9b42163160fe8ff8c3500c099df10f9139670c",
@@ -5830,6 +5826,50 @@
    "for information about upcoming SEVIS releases.",
    "Guidance documents help the public understand how U.S. Immigration and Customs Enforcement (ICE) administers its statutory and regulatory authorities. In general, guidance documents lack the force and effect of law, except as authorized by law or as incorporated into a contract."
   ],
-  "checked": "2026-12-23T18:22:35.258400+00:00"
+  "checked": "2026-12-24T00:59:40.011860+00:00"
+ },
+ "de-daad-news": {
+  "fp": "2ad10e2f419089d7f1bb9c4e95b2fe8aa8aa0d5aae75ef01bd2484d133e827aa",
+  "lines": [
+   "Nachdem der DAAD am 17.12.",
+   "Opfer eines Cyberangriffs",
+   "wurde, halten wir Sie auf dieser Seite auf dem Laufenden. Weitere Informationen werden sukzessive zur Verfügung gestellt. Hier finden Sie weitere Informationen für",
+   "Geförderte des DAAD",
+   ", für",
+   "geförderte Hochschulen",
+   "und zu",
+   "Erasmus+",
+   ".",
+   "Stand 21.12.2026",
+   "Was ist passiert?",
+   "Am 17.12. wurden die IT-Systeme des DAAD Opfer von Cyberangriffen durch unbefugte Externe. Dabei ist es gelungen, in die Systeme des DAAD einzudringen; im Monitoring-Tool, auf der Lehr-Lern-Plattform und im Identitätsmanagementsystem des DAAD kam es zu Datenschutzvorfällen (Abfluss von Nutzendendaten). Der DAAD hat daraufhin alle gefährdeten Systeme vom Netz genommen, um eine weitere Kompromittierung zu verhindern. Soweit wir bisher sagen können, sind keine Daten aus dem Fördermanagement des DAAD abgeflossen. Bei den abgeflossenen Daten handelt es sich nach bisherigem Kenntnisstand um Mailadressen, Inhalte der Lehr-Lernplattform und übergreifende Daten des Monitoring-Tools. Ob Passwörter betroffen sind, können wir im Moment noch nicht genau sagen.",
+   "Was wurde unternommen?",
+   "Der DAAD hat unmittelbar nach den Angriffen reagiert und umfangreiche Sicherheitsmaßnahmen umgesetzt. Das Krisenteam des DAAD arbeitet kontinuierlich an der Aufklärung und an der Wiederherstellung eines sicheren Betriebs der IT-Systeme. Konkret:",
+   "Alle gefährdeten Webseiten und IT-Systeme wurden vom Netz genommen, um weiteren Schaden zu verhindern. Diese bleiben über den Jahreswechsel abgeschaltet.",
+   "Die zuständigen Behörden wurden fristgerecht über die Datenschutzvorfälle informiert.",
+   "Der DAAD arbeitet eng mit Cybersicherheitsexperten und Cyberforensikern zusammen, um das Ausmaß des Angriffs und die Schwachstellen der Systeme genauer zu analysieren.",
+   "Der DAAD arbeitet außerdem mit den zuständigen Strafverfolgungsbehörden zur Aufklärung der Vorfälle zusammen.",
+   "Diejenigen, die von dem Datenschutzvorfall im Monitoring-Tool direkt betroffen sind, werden im Rahmen des Möglichen von der Mailadresse datenschutz@info.daad-newsletter.de informiert.",
+   "Alternativ finden sie hier weitere Informationen",
+   ".",
+   "Diejenigen, die von dem Datenschutzvorfall auf der Lehr-Lernplattform und im Identitätsmanagementsystem des DAAD betroffen sind, finden",
+   "hier weitere Informationen.",
+   "Was bedeutet die Abschaltung der Systeme für die Zusammenarbeit mit dem DAAD?",
+   "Der DAAD hat auch das System abgeschaltet, über das Hochschulen oder Studierende sich auf DAAD-Stipendien und Projektförderungen bewerben können. Das bedeutet, dass aktuell keine Bewerbungen eingereicht werden können.",
+   "Bewerbungsfristen, die bis zum 10. Januar auslaufen, werden verlängert. Entsprechende Details werde zu gegebener Zeit auf dieser Seite bekanntgegeben; sobald die Portale wieder funktionsfähig sind, wird der DAAD auch dort informieren.",
+   "Auch eine Kommunikation über das DAAD-Portal ist derzeit nicht möglich. Bitte informieren Sie sich vor allem über diese Webseite; hier werden wir laufend neue Informationen einstellen.",
+   "Ausschließlich für spezielle Rückfragen zum Datenschutz",
+   "steht Ihnen",
+   "datenschutz@daad.de",
+   "zur Verfügung.",
+   "Worauf sollten Sie verstärkt achten, wenn Sie mit dem DAAD zusammenarbeiten?",
+   "Der DAAD rät zu erhöhter Aufmerksamkeit und dem Einhalten bekannter Vorsichtsmaßnahmen. Diese Maßnahmen umfassen insbesondere:",
+   "Besondere Aufmerksamkeit gegenüber möglicherweise verdächtigen Kontaktversuchen per E-Mail, auch im DAAD-Kontext oder über DAAD-ähnliche E-Mailadressen. Grundsätzlich sollten niemals Bankdaten oder Passwörter preisgegeben werden.",
+   "Kein Öffnen von verdächtigen E-Mails sowie kein Anklicken von Links in E-Mails unbekannter oder verdächtiger Absender.",
+   "Weitere Hinweise zum Thema Cybersicherheit finden Sie auch auf der Internetseite des Bundesamts für Sicherheit in der Informationstechnik unter",
+   "www.bsi.bund.de",
+   "."
+  ],
+  "checked": "2026-12-24T00:59:40.011860+00:00"
  }
 }
