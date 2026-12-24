@@ -1,28 +1,13 @@
-# Official-source scan, 24 December 2026 00:59 UTC
+# Official-source scan, 24 December 2026 09:36 UTC
 
-23 of 35 sources checked. 3 possible change(s). 12 source(s) unreachable.
+22 of 35 sources checked. 1 possible change(s). 13 source(s) unreachable.
 
-## Canada: IRCC: notices
-Source: https://www.canada.ca/en/immigration-refugees-citizenship/news/notices.html
-+ Notice – Canada extends temporary measure to support workers and employers in Quebec
-+ December 23, 2026
-+ 2026-12-23
-- 2026-12-18
-
-## United States: White House: presidential actions
-Source: https://www.whitehouse.gov/presidential-actions/
-+ Continuing to Promote Pro-Science, Pro-Farmer Agricultural Practices and Research
-+ December 23, 2026
-+ PROTECTING THE INTEGRITY OF THE SUPPLEMENTAL NUTRITION ASSISTANCE PROGRAM
-+ December 23, 2026
-- Providing An Order Of Succession Within The Department of Justice
-- December 9, 2026
-- NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026
-- December 4, 2026
-
-## South Korea: Korean government: student visa money to show
-Source: https://www.korea.kr/news/policyNewsView.do?newsId=148916751
-- 15만 원 중 딱 1,000원 남긴 고수의 찐사용기
+## Ireland: Department of Justice: press releases
+Source: https://www.gov.ie/en/department-of-justice/press-releases/
++ VAT reduction on livestock vaccines and expanded accelerated capital allowance for farm safety equipment to take effect from January – Tánaiste and Minister Heydon
++ 24 December 2026;
+- Minister Lawless announces next phase of Student Accommodation Programme with potential to deliver up to 1,531 additional student beds
+- Department of Further and Higher Education, Research, Innovation and Science;
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
@@ -36,6 +21,7 @@ Source: https://www.korea.kr/news/policyNewsView.do?newsId=148916751
 - Campus France: news (covers Bienvenue en France label updates) (https://www.campusfrance.org/en/actu): HTTPError: HTTP Error 404: Not Found
 - Department of Home Affairs: newsroom (https://www.homeaffairs.gov.au/news-media): HTTPError: HTTP Error 403: Forbidden
 - Federal Foreign Office: newsroom (https://www.auswaertiges-amt.de/en/newsroom): HTTPError: HTTP Error 400: Bad Request
+- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): HTTPError: HTTP Error 403: Forbidden
 - Migrationsverket: news archive (https://www.migrationsverket.se/English/About-the-Migration-Agency/Press-and-news/News-archive.html): HTTPError: HTTP Error 404: 
 
 Verify each change on the official page before updating the comparator.
