@@ -1,18 +1,6 @@
-# Official-source scan, 24 December 2026 18:01 UTC
+# Official-source scan, 25 December 2026 00:56 UTC
 
-23 of 35 sources checked. 2 possible change(s). 12 source(s) unreachable.
-
-## United States: White House: presidential actions
-Source: https://www.whitehouse.gov/presidential-actions/
-+ Protecting American Workers from the Corporate Offshoring of White-Collar Jobs
-+ December 24, 2026
-- Establishing the National Compact to Defeat Violent Crime
-
-## Ireland: Department of Justice: press releases
-Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Ireland’s response to humanitarian crises throughout the world in 2026
-+ Department of Foreign Affairs and Trade;
-- Childminders to be able to earn up to €20,000 free from Income Tax and USC from January – Tánaiste
+22 of 35 sources checked. 0 possible change(s). 13 source(s) unreachable.
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
@@ -26,6 +14,7 @@ Source: https://www.gov.ie/en/department-of-justice/press-releases/
 - Campus France: news (covers Bienvenue en France label updates) (https://www.campusfrance.org/en/actu): HTTPError: HTTP Error 404: Not Found
 - Department of Home Affairs: newsroom (https://www.homeaffairs.gov.au/news-media): HTTPError: HTTP Error 403: Forbidden
 - Federal Foreign Office: newsroom (https://www.auswaertiges-amt.de/en/newsroom): HTTPError: HTTP Error 400: Bad Request
+- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): HTTPError: HTTP Error 403: Forbidden
 - Migrationsverket: news archive (https://www.migrationsverket.se/English/About-the-Migration-Agency/Press-and-news/News-archive.html): HTTPError: HTTP Error 404: 
 
 Verify each change on the official page before updating the comparator.
