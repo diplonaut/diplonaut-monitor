@@ -1,6 +1,12 @@
-# Official-source scan, 26 December 2026 00:43 UTC
+# Official-source scan, 26 December 2026 09:13 UTC
 
-22 of 35 sources checked. 0 possible change(s). 13 source(s) unreachable.
+23 of 35 sources checked. 1 possible change(s). 12 source(s) unreachable.
+
+## Ireland: Department of Justice: press releases
+Source: https://www.gov.ie/en/department-of-justice/press-releases/
++ Home Carer Tax Credit to increase to €2,050 on New Year’s Day – Tánaiste
++ 26 December 2026;
+- Minister Heydon announces extension to closing date for Organic Processing Investment Grant (OPIG) Scheme 2027
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
@@ -14,7 +20,6 @@
 - Campus France: news (covers Bienvenue en France label updates) (https://www.campusfrance.org/en/actu): HTTPError: HTTP Error 404: Not Found
 - Department of Home Affairs: newsroom (https://www.homeaffairs.gov.au/news-media): HTTPError: HTTP Error 403: Forbidden
 - Federal Foreign Office: newsroom (https://www.auswaertiges-amt.de/en/newsroom): HTTPError: HTTP Error 400: Bad Request
-- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): HTTPError: HTTP Error 403: Forbidden
 - Migrationsverket: news archive (https://www.migrationsverket.se/English/About-the-Migration-Agency/Press-and-news/News-archive.html): HTTPError: HTTP Error 404: 
 
 Verify each change on the official page before updating the comparator.
