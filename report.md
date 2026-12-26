@@ -1,12 +1,6 @@
-# Official-source scan, 26 December 2026 09:13 UTC
+# Official-source scan, 26 December 2026 17:05 UTC
 
-23 of 35 sources checked. 1 possible change(s). 12 source(s) unreachable.
-
-## Ireland: Department of Justice: press releases
-Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Home Carer Tax Credit to increase to €2,050 on New Year’s Day – Tánaiste
-+ 26 December 2026;
-- Minister Heydon announces extension to closing date for Organic Processing Investment Grant (OPIG) Scheme 2027
+23 of 35 sources checked. 0 possible change(s). 12 source(s) unreachable.
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
