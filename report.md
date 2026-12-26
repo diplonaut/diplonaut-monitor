@@ -1,6 +1,6 @@
-# Official-source scan, 26 December 2026 17:05 UTC
+# Official-source scan, 26 December 2026 21:11 UTC
 
-23 of 35 sources checked. 0 possible change(s). 12 source(s) unreachable.
+22 of 35 sources checked. 0 possible change(s). 13 source(s) unreachable.
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
@@ -14,6 +14,7 @@
 - Campus France: news (covers Bienvenue en France label updates) (https://www.campusfrance.org/en/actu): HTTPError: HTTP Error 404: Not Found
 - Department of Home Affairs: newsroom (https://www.homeaffairs.gov.au/news-media): HTTPError: HTTP Error 403: Forbidden
 - Federal Foreign Office: newsroom (https://www.auswaertiges-amt.de/en/newsroom): HTTPError: HTTP Error 400: Bad Request
+- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): HTTPError: HTTP Error 403: Forbidden
 - Migrationsverket: news archive (https://www.migrationsverket.se/English/About-the-Migration-Agency/Press-and-news/News-archive.html): HTTPError: HTTP Error 404: 
 
 Verify each change on the official page before updating the comparator.
