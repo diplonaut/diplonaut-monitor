@@ -1,6 +1,12 @@
-# Official-source scan, 28 December 2026 00:24 UTC
+# Official-source scan, 28 December 2026 10:34 UTC
 
-23 of 35 sources checked. 0 possible change(s). 12 source(s) unreachable.
+23 of 35 sources checked. 1 possible change(s). 12 source(s) unreachable.
+
+## Ireland: Department of Justice: press releases
+Source: https://www.gov.ie/en/department-of-justice/press-releases/
++ Rent Tax Credit to rise to €2,300 for couples from New Year – Tánaiste
++ 28 December 2026;
+- Minister of State Robert Troy TD appoints members to the Digital Assets Industry Group
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
