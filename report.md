@@ -1,12 +1,6 @@
-# Official-source scan, 27 December 2026 19:17 UTC
+# Official-source scan, 28 December 2026 00:24 UTC
 
-23 of 35 sources checked. 1 possible change(s). 12 source(s) unreachable.
-
-## Ireland: Department of Justice: press releases
-Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Taoiseach publishes report on how Budget 2027 addresses child poverty: the value of targeting support at children and families with greatest need
-+ 27 December 2026;
-- Government publishes National Strategic Risk Assessment 2026 outlining top strategic risks facing Ireland
+23 of 35 sources checked. 0 possible change(s). 12 source(s) unreachable.
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
