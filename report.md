@@ -1,29 +1,10 @@
-# Official-source scan, 29 December 2026 14:10 UTC
+# Official-source scan, 29 December 2026 21:39 UTC
 
 25 of 35 sources checked. 1 possible change(s). 10 source(s) unreachable.
 
-## Ireland: Department of Justice: press releases
-Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Minister Heydon notes the significant payment amounts issued in 2026 by the Department of Agriculture, Food and the Marine
-+ Minister Heydon announces over €39 million in humanitarian and development funding to the United Nations World Food Programme and Food and Agriculture Organisation
-+ Ministers Jim O’Callaghan and Colm Brophy welcome successful first six months of landmark international protection reforms
-+ Department of Justice, Home Affairs and Migration;
-+ Ministers McEntee and Richmond announce 2027 funding for Ireland's flagship grant, ‘Ireland's Civil Society Partnership for a Better World’
-+ Tánaiste publishes Annual Report of Anti-Money Laundering Steering Committee
-+ Minister O’Brien welcomes bumper year for home energy upgrades as more and more homes avail of grants
-+ Department of Climate, Energy and the Environment;
-- Taoiseach publishes report on how Budget 2027 addresses child poverty: the value of targeting support at children and families with greatest need
-- 27 December 2026;
-- Home Carer Tax Credit to increase to €2,050 on New Year’s Day – Tánaiste
-- 26 December 2026;
-- Ireland’s response to humanitarian crises throughout the world in 2026
-- 24 December 2026;
-- VAT reduction on livestock vaccines and expanded accelerated capital allowance for farm safety equipment to take effect from January – Tánaiste and Minister Heydon
-- 24 December 2026;
-- Minister Butler encourages people to look after their mental health and reach out for support this Christmas
-- 23 December 2026;
-- Department of Health;
-- Minister Heydon confirms stallion inspections to take place in spring 2027
+## South Korea: Korean government: student visa money to show
+Source: https://www.korea.kr/news/policyNewsView.do?newsId=148916751
++ '청년 AI 첫 일자리' 지원…채용 기업에 1인당 월 최대 235만 원
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
