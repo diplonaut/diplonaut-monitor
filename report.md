@@ -1,12 +1,18 @@
-# Official-source scan, 28 December 2026 21:47 UTC
+# Official-source scan, 29 December 2026 05:13 UTC
 
 25 of 35 sources checked. 1 possible change(s). 10 source(s) unreachable.
 
 ## Ireland: Department of Justice: press releases
 Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Minister McEntee Statement on Cuba
-- Minister Naughton puts young people’s views at heart of new guidance for student councils
-- Department of Education and Youth;
++ Government Chief Whip Mary Butler confirms 50 Bills passed by Houses of Oireachtas in 2026
++ 29 December 2026;
++ Purple sea urchin shows signs of recovery in Lough Hyne
++ 29 December 2026;
++ Department of Housing, Local Government and Heritage;
+- Discover OPW sites across Dublin between Christmas and New Year
+- Office of Public Works;
+- Minister Jim O'Callaghan announces major progress in €2.18 billion Justice sector investment programme
+- Department of Justice, Home Affairs and Migration;
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
