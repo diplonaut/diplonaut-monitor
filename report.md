@@ -1,18 +1,29 @@
-# Official-source scan, 29 December 2026 05:13 UTC
+# Official-source scan, 29 December 2026 14:10 UTC
 
 25 of 35 sources checked. 1 possible change(s). 10 source(s) unreachable.
 
 ## Ireland: Department of Justice: press releases
 Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Government Chief Whip Mary Butler confirms 50 Bills passed by Houses of Oireachtas in 2026
-+ 29 December 2026;
-+ Purple sea urchin shows signs of recovery in Lough Hyne
-+ 29 December 2026;
-+ Department of Housing, Local Government and Heritage;
-- Discover OPW sites across Dublin between Christmas and New Year
-- Office of Public Works;
-- Minister Jim O'Callaghan announces major progress in €2.18 billion Justice sector investment programme
-- Department of Justice, Home Affairs and Migration;
++ Minister Heydon notes the significant payment amounts issued in 2026 by the Department of Agriculture, Food and the Marine
++ Minister Heydon announces over €39 million in humanitarian and development funding to the United Nations World Food Programme and Food and Agriculture Organisation
++ Ministers Jim O’Callaghan and Colm Brophy welcome successful first six months of landmark international protection reforms
++ Department of Justice, Home Affairs and Migration;
++ Ministers McEntee and Richmond announce 2027 funding for Ireland's flagship grant, ‘Ireland's Civil Society Partnership for a Better World’
++ Tánaiste publishes Annual Report of Anti-Money Laundering Steering Committee
++ Minister O’Brien welcomes bumper year for home energy upgrades as more and more homes avail of grants
++ Department of Climate, Energy and the Environment;
+- Taoiseach publishes report on how Budget 2027 addresses child poverty: the value of targeting support at children and families with greatest need
+- 27 December 2026;
+- Home Carer Tax Credit to increase to €2,050 on New Year’s Day – Tánaiste
+- 26 December 2026;
+- Ireland’s response to humanitarian crises throughout the world in 2026
+- 24 December 2026;
+- VAT reduction on livestock vaccines and expanded accelerated capital allowance for farm safety equipment to take effect from January – Tánaiste and Minister Heydon
+- 24 December 2026;
+- Minister Butler encourages people to look after their mental health and reach out for support this Christmas
+- 23 December 2026;
+- Department of Health;
+- Minister Heydon confirms stallion inspections to take place in spring 2027
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
