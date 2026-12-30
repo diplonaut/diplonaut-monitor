@@ -1,10 +1,10 @@
-# Official-source scan, 29 December 2026 21:39 UTC
+# Official-source scan, 30 December 2026 04:02 UTC
 
 25 of 35 sources checked. 1 possible change(s). 10 source(s) unreachable.
 
 ## South Korea: Korean government: student visa money to show
 Source: https://www.korea.kr/news/policyNewsView.do?newsId=148916751
-+ '청년 AI 첫 일자리' 지원…채용 기업에 1인당 월 최대 235만 원
+- '청년 AI 첫 일자리' 지원…채용 기업에 1인당 월 최대 235만 원
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
