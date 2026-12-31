@@ -736,7 +736,7 @@
    "First published.",
    "Contents"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "uk-student-visa": {
   "fp": "470f844af21ee5b64631b5f8088a3cecd93a702dbfc1dc19651c3a697d4cef0a",
@@ -888,7 +888,7 @@
    "Check if you can extend your visa",
    "If you break the conditions of your visa you may not be able to come to the UK again."
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "ca-funds": {
   "fp": "a900c792ef0dcf6dbd723ea44d1512a6d5eb81c5204774d03415cd48f0302831",
@@ -1056,7 +1056,7 @@
    "Page details",
    "2026-08-28"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "ca-notices": {
   "fp": "98dfa1f8616fc1f201335972c34d38f2362cb19c5473c393e8270c7ad3507ab8",
@@ -1933,7 +1933,7 @@
    "Page details",
    "2026-12-23"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "us-fedreg": {
   "since": "2026-09-01",
@@ -1965,12 +1965,27 @@
    "2026-26525",
    "2026-26532"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "us-wh": {
-  "fp": "31caaee267a288b50b90a9252c624be95bd2498e25b8b616a56a75da24ccaea1",
+  "fp": "b28749147370fa19bcfc41769b48173cf63583b4992ef841fd716fd55ad3260f",
   "lines": [
    "Presidential Actions",
+   "To Take Certain Actions Under the African Growth and Opportunity Act and for Other Purposes",
+   "Presidential Actions",
+   ",",
+   "Proclamations",
+   "December 30, 2026",
+   "Further Strengthening Actions Taken to Adjust Imports of Copper into the United States",
+   "Presidential Actions",
+   ",",
+   "Proclamations",
+   "December 30, 2026",
+   "Addressing Threats to the United States Posed by the Situation in Somalia",
+   "Presidential Actions",
+   ",",
+   "Executive Orders",
+   "December 30, 2026",
    "Joint Declaration by the Shield of the Americas on Cuba",
    "Presidential Actions",
    ",",
@@ -2005,24 +2020,9 @@
    "Presidential Actions",
    ",",
    "Proclamations",
-   "December 15, 2026",
-   "Presidential Permit: Authorizing the General Service Administration to Construct, Maintain, And Operate the Douglas Commercial Land Port of Entry",
-   "Presidential Actions",
-   ",",
-   "Presidential Memoranda",
-   "December 11, 2026",
-   "National Security Presidential Memorandum/NSPM-19",
-   "Presidential Actions",
-   ",",
-   "Presidential Memoranda",
-   "December 11, 2026",
-   "Providing for the Closing of Executive Departments and Agencies of the Federal Government on December 24, 2026",
-   "Presidential Actions",
-   ",",
-   "Executive Orders",
-   "December 11, 2026"
+   "December 15, 2026"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "de-funds": {
   "fp": "7a70e64f90f01ac7bc7cc0ec0cfa6b0a3d2aa0e25687e6d45dbfd0028f426876",
@@ -2070,7 +2070,7 @@
    "Mail",
    "nach oben"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "nl-amounts": {
   "fp": "d490377be6f04888da3a93b2252342f6e5c75bad8267c36418b997d191bbf598",
@@ -2441,7 +2441,7 @@
    "All income requirements:",
    "Income requirements: independent, sustainable and sufficient income"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "ie-funds": {
   "fp": "33818f97173330a8e045f77d969e0f59af64a14ec0d5f640a3480923443b278e",
@@ -2635,7 +2635,7 @@
    "Services consulaires",
    "Dans cette section, vous trouverez des informations sur votre inscription, une naissance, comment demander une carte d'identité ..."
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "be-dofi": {
   "fp": "b068b40e5527a27db2918b311d7ab65b72b8e58cafc5a222bc21a0b971e3b9c0",
@@ -2683,7 +2683,7 @@
    "Bijlage 32 Verbintenis tot tenlasteneming (docx)",
    "14.38 KB"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "au-news": {
   "fp": "dc9bd1b7c93c3ac0dbafe5667d3257d8763546ce959ca8208e767085b19a37dc",
@@ -3483,7 +3483,7 @@
    "Here",
    "you will find our FAQs on entry and residence for third-country students."
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "dk-siri": {
   "fp": "2a351e2ef22eb5114924e27940eec6d58248ab3cb496bb20549b140f2ddce19b",
@@ -3792,7 +3792,7 @@
    "Last updated 01-10-2026 - Published by: SIRI",
    "-->"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "dk-work": {
   "fp": "d6e34326d51ac87b4f856e6aeb3cb32bafd2d9b3a1565ebd53b19645845306df",
@@ -3809,7 +3809,7 @@
    "Send link",
    "Last updated 09-09-2026 - Published by: SIRI"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "se-he": {
   "fp": "0f3df6165241c543c477b4a00f011976b43367a470ce994ef1cc540898bf25fa",
@@ -4553,7 +4553,7 @@
    "New rules for researchers and doctoral students",
    "The Swedish Parliament has decided on new rules for researchers and doctoral students. The rules mean, among other things, that doctoral students with a hosting agreement can receive a residence permit for research, that it will be easier to receive a permanent residence permit, and that you can apply for another permit in Sweden in more situations."
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "jp-work": {
   "fp": "bb98290744fe5ba408a983434cef6366215de342202e459b20655b5eaee4e7b7",
@@ -4755,10 +4755,10 @@
    "正しく表示されない場合は、最新バージョンをご利用ください。",
    "ページトップ"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "kr-funds": {
-  "fp": "5e95425479a9294c9929c49f4cd779447c81fa556c082dace817a6a5067958d6",
+  "fp": "1f2b279212bed040e5459c3c04e834dd7415f1f827b7af74af821933af332982",
   "lines": [
    "유학생 비자 발급시 재정능력 심사 완화…시간제 취업도 허용",
    "법무부, 외국인 유학생 비자제도 개선…다음달 3일부터 시행",
@@ -4781,9 +4781,10 @@
    "이 밖에 유학생이 법령에 따라 의무로 규정된 현장실습, 교육부 고시에 따른 ‘표준 현장실습학기제’에 참여하는 경우에는 시간제 취업 허가를 받지 않아도 내국인 학생과 동일한 실습 기회를 부여받게 된다.",
    "법무부는 “앞으로도 관계부처 및 대학과 지속으로 협력해 우수 유학생 유치를 지원하면서도, 유학 제도가 불법 체류·불법 취업의 통로로 악용되지 않도록 적정한 체류 관리를 통한 유학생의 질적 성장을 위해 노력하겠다”고 밝혔다.",
    "다음 각 호의 어느 하나에 해당하는 자는 500만원 이하의 벌금에 처한다.",
+   "2027년부터 혼인신고 부부에게 100만 원 드려요!",
    "혼인신고 부부에게 혼인지원금 100만 원 드려요!"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "kr-d10": {
   "fp": "dba56bcdb5143c5c510b527c8186e5ba9ad4ec1d50327ee71a9526d3f741633d",
@@ -4847,7 +4848,7 @@
    "공공누리 AI유형(출처표시)",
    "\" 조건에 따라 누구나 이용할 수 있습니다."
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "_failed": [
   "at-funds",
@@ -5036,7 +5037,7 @@
    "General",
    "Show results"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "au-news-listing": {
   "fp": "dc9fb296d6395455963ab6db2f24afe681179366884c325b3cf9fa453a03601b",
@@ -5104,7 +5105,7 @@
    "Footer content",
    "arrow_upward"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "de-aa-news": {
   "fp": "8dde0b82460792f28e98a659427fa1d4e410a792e93f588d3a5e390a2141852a",
@@ -5120,10 +5121,10 @@
    "Mail",
    "Top of page"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "ie-doj-press": {
-  "fp": "75b5688390e6cbf5fada4c825bfbef75c7d2e90e366f9dee6c6b481b2fccecd9",
+  "fp": "bd562d3272441cfe634a4c363e88bb8a9931b0ea48e55edb43d6be971f0005ac",
   "lines": [
    "Did you find what you were looking for?",
    "Find what you were looking for?",
@@ -5135,6 +5136,31 @@
    "search",
    "100 results",
    "with category",
+   "Minister Naughton highlights progress in tackling educational disadvantage and easing costs for families",
+   "31 December 2026;",
+   "Department of Education and Youth;",
+   "Press release",
+   "Minister Browne approves over €280m in funding to deliver over 1,200 new cost rental homes",
+   "31 December 2026;",
+   "Department of Housing, Local Government and Heritage;",
+   "Press release",
+   "VAT reduction on livestock vaccines and expanded accelerated capital allowance for farm safety equipment to take effect from January – Tánaiste and Minister Heydon",
+   "31 December 2026;",
+   "Department of Finance;",
+   "Department of Agriculture, Food and the Marine;",
+   "Press release",
+   "Minister for Health announces expansion of the Free Contraception Scheme from 1 January 2027 to include women aged 36 and 37",
+   "31 December 2026;",
+   "Department of Health;",
+   "Press release",
+   "Ministers Lawless and Harkin reflect on a year of transformation across further and higher education, skills and research",
+   "31 December 2026;",
+   "Department of Further and Higher Education, Research, Innovation and Science;",
+   "Press release",
+   "Workers to keep more of what they earn as Budget tax cuts take effect tomorrow – Tánaiste",
+   "31 December 2026;",
+   "Department of Finance;",
+   "Press release",
    "Formal conclusion of Irish EU Presidency marked by Minister Thomas Byrne",
    "31 December 2026;",
    "Department of Foreign Affairs and Trade;",
@@ -5151,30 +5177,6 @@
    "Minister McEntee highlights Ireland's achievements on European security and defence during EU Presidency",
    "30 December 2026;",
    "Department of Defence;",
-   "Press release",
-   "Minister Heydon notes the significant payment amounts issued in 2026 by the Department of Agriculture, Food and the Marine",
-   "29 December 2026;",
-   "Department of Agriculture, Food and the Marine;",
-   "Press release",
-   "Minister Heydon announces over €39 million in humanitarian and development funding to the United Nations World Food Programme and Food and Agriculture Organisation",
-   "29 December 2026;",
-   "Department of Agriculture, Food and the Marine;",
-   "Press release",
-   "Ministers Jim O’Callaghan and Colm Brophy welcome successful first six months of landmark international protection reforms",
-   "29 December 2026;",
-   "Department of Justice, Home Affairs and Migration;",
-   "Press release",
-   "Ministers McEntee and Richmond announce 2027 funding for Ireland's flagship grant, ‘Ireland's Civil Society Partnership for a Better World’",
-   "29 December 2026;",
-   "Department of Foreign Affairs and Trade;",
-   "Press release",
-   "Tánaiste publishes Annual Report of Anti-Money Laundering Steering Committee",
-   "29 December 2026;",
-   "Department of Finance;",
-   "Press release",
-   "Minister O’Brien welcomes bumper year for home energy upgrades as more and more homes avail of grants",
-   "29 December 2026;",
-   "Department of Climate, Energy and the Environment;",
    "Press release",
    "Filters",
    "Categories",
@@ -5374,7 +5376,7 @@
    "Clear filters",
    "Apply filters"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "jp-isa-press": {
   "fp": "28446b32d4777aa0a8bfb2f05923caa1da3fbc425d3e165096d7e8f50cf9701f",
@@ -5527,7 +5529,7 @@
    "に掲載しております。",
    "ページトップ"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "jp-jasso": {
   "fp": "4a6288fefd391f03b420d1fc814a34c23bdd014a4ef5355d3b8a2ab83fff254d",
@@ -5602,7 +5604,7 @@
    "View all",
    "Search"
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "us-sits": {
   "fp": "048487b445e04d80506e00b65a9b42163160fe8ff8c3500c099df10f9139670c",
@@ -5828,7 +5830,7 @@
    "for information about upcoming SEVIS releases.",
    "Guidance documents help the public understand how U.S. Immigration and Customs Enforcement (ICE) administers its statutory and regulatory authorities. In general, guidance documents lack the force and effect of law, except as authorized by law or as incorporated into a contract."
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  },
  "de-daad-news": {
   "fp": "2ad10e2f419089d7f1bb9c4e95b2fe8aa8aa0d5aae75ef01bd2484d133e827aa",
@@ -5872,6 +5874,6 @@
    "www.bsi.bund.de",
    "."
   ],
-  "checked": "2026-12-31T01:29:12.422104+00:00"
+  "checked": "2026-12-31T09:57:13.971383+00:00"
  }
 }
