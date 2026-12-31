@@ -1,23 +1,16 @@
-# Official-source scan, 30 December 2026 20:58 UTC
+# Official-source scan, 31 December 2026 01:29 UTC
 
-25 of 35 sources checked. 4 possible change(s). 10 source(s) unreachable.
+25 of 35 sources checked. 2 possible change(s). 10 source(s) unreachable.
 
-## United States: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Waiver of the Foreign Residence Requirement of Section 212(e) of the Immigration and Nationality Act
-Source: https://www.federalregister.gov/documents/2026/12/30/2026-26532/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection
-
-## United States: Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Notice of Appeal or Motion
-Source: https://www.federalregister.gov/documents/2026/12/30/2026-26525/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection
-
-## United States: White House: presidential actions
-Source: https://www.whitehouse.gov/presidential-actions/
-+ Joint Declaration by the Shield of the Americas on Cuba
-+ December 30, 2026
-- Protecting Americans from Foreign Extremism
-- December 10, 2026
+## South Korea: Korean government: student visa money to show
+Source: https://www.korea.kr/news/policyNewsView.do?newsId=148916751
++ 혼인신고 부부에게 혼인지원금 100만 원 드려요!
 
 ## Ireland: Department of Justice: press releases
 Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Department of Housing, Local Government and Heritage;
++ Formal conclusion of Irish EU Presidency marked by Minister Thomas Byrne
++ 31 December 2026;
+- Government Chief Whip Mary Butler confirms 50 Bills passed by Houses of Oireachtas in 2026
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
