@@ -736,7 +736,7 @@
    "First published.",
    "Contents"
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "uk-student-visa": {
   "fp": "470f844af21ee5b64631b5f8088a3cecd93a702dbfc1dc19651c3a697d4cef0a",
@@ -888,7 +888,7 @@
    "Check if you can extend your visa",
    "If you break the conditions of your visa you may not be able to come to the UK again."
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "ca-funds": {
   "fp": "a900c792ef0dcf6dbd723ea44d1512a6d5eb81c5204774d03415cd48f0302831",
@@ -1056,7 +1056,7 @@
    "Page details",
    "2026-08-28"
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "ca-notices": {
   "fp": "98dfa1f8616fc1f201335972c34d38f2362cb19c5473c393e8270c7ad3507ab8",
@@ -1933,7 +1933,7 @@
    "Page details",
    "2026-12-23"
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "us-fedreg": {
   "since": "2026-09-01",
@@ -1965,7 +1965,7 @@
    "2026-26525",
    "2026-26532"
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "us-wh": {
   "fp": "b28749147370fa19bcfc41769b48173cf63583b4992ef841fd716fd55ad3260f",
@@ -2022,7 +2022,7 @@
    "Proclamations",
    "December 15, 2026"
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "de-funds": {
   "fp": "7a70e64f90f01ac7bc7cc0ec0cfa6b0a3d2aa0e25687e6d45dbfd0028f426876",
@@ -2070,10 +2070,10 @@
    "Mail",
    "nach oben"
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "nl-amounts": {
-  "fp": "d490377be6f04888da3a93b2252342f6e5c75bad8267c36418b997d191bbf598",
+  "fp": "0f3dd00d42b0e4481a89057c6a4317ce84024812f0359af0823b490a8fb10ef9",
   "lines": [
    "Required amounts income requirements",
    "On this page you will find the required amounts per residence permit. Your income should at least be equal to the required amount for the residence permit you are applying for.",
@@ -2283,9 +2283,9 @@
    "Gross profit per month (with holiday allowance)",
    "€1.766,77",
    "Application for a residence permit seafaring service",
-   "Required amount 2026",
+   "Required amount 2027",
    "Required amount per month",
-   "$ 690",
+   "$ 704",
    "Application for a residence permit as an au pair",
    "These required amounts are valid from 1 July 2026 up to and including 31 December 2026.",
    "​Host family of a married/unmarried couple living together",
@@ -2441,7 +2441,7 @@
    "All income requirements:",
    "Income requirements: independent, sustainable and sufficient income"
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "ie-funds": {
   "fp": "33818f97173330a8e045f77d969e0f59af64a14ec0d5f640a3480923443b278e",
@@ -2635,7 +2635,7 @@
    "Services consulaires",
    "Dans cette section, vous trouverez des informations sur votre inscription, une naissance, comment demander une carte d'identité ..."
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "be-dofi": {
   "fp": "b068b40e5527a27db2918b311d7ab65b72b8e58cafc5a222bc21a0b971e3b9c0",
@@ -2683,7 +2683,7 @@
    "Bijlage 32 Verbintenis tot tenlasteneming (docx)",
    "14.38 KB"
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "au-news": {
   "fp": "dc9bd1b7c93c3ac0dbafe5667d3257d8763546ce959ca8208e767085b19a37dc",
@@ -3483,7 +3483,7 @@
    "Here",
    "you will find our FAQs on entry and residence for third-country students."
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "dk-siri": {
   "fp": "2a351e2ef22eb5114924e27940eec6d58248ab3cb496bb20549b140f2ddce19b",
@@ -4553,7 +4553,7 @@
    "New rules for researchers and doctoral students",
    "The Swedish Parliament has decided on new rules for researchers and doctoral students. The rules mean, among other things, that doctoral students with a hosting agreement can receive a residence permit for research, that it will be easier to receive a permanent residence permit, and that you can apply for another permit in Sweden in more situations."
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "jp-work": {
   "fp": "bb98290744fe5ba408a983434cef6366215de342202e459b20655b5eaee4e7b7",
@@ -4755,7 +4755,7 @@
    "正しく表示されない場合は、最新バージョンをご利用ください。",
    "ページトップ"
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "kr-funds": {
   "fp": "1f2b279212bed040e5459c3c04e834dd7415f1f827b7af74af821933af332982",
@@ -4856,9 +4856,14 @@
   "au-news",
   "ch-entry",
   "ch-media",
+  "de-daad-news",
+  "dk-siri",
+  "dk-work",
   "fr-campusfrance-actu",
   "fr-fees",
   "ie-funds",
+  "kr-d10",
+  "kr-funds",
   "se-mv-news",
   "us-dos"
  ],
@@ -5037,7 +5042,7 @@
    "General",
    "Show results"
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "au-news-listing": {
   "fp": "dc9fb296d6395455963ab6db2f24afe681179366884c325b3cf9fa453a03601b",
@@ -5105,7 +5110,7 @@
    "Footer content",
    "arrow_upward"
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "de-aa-news": {
   "fp": "8dde0b82460792f28e98a659427fa1d4e410a792e93f588d3a5e390a2141852a",
@@ -5121,10 +5126,10 @@
    "Mail",
    "Top of page"
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "ie-doj-press": {
-  "fp": "bd562d3272441cfe634a4c363e88bb8a9931b0ea48e55edb43d6be971f0005ac",
+  "fp": "bfc70dd36b87b56d93e4121a76a2305ac5ed26b69124d4ab542bb08a0053c439",
   "lines": [
    "Did you find what you were looking for?",
    "Find what you were looking for?",
@@ -5136,6 +5141,18 @@
    "search",
    "100 results",
    "with category",
+   "Taoiseach Micheál Martin holds phone call with President Zelenskyy of Ukraine",
+   "31 December 2026;",
+   "Department of the Taoiseach;",
+   "Press release",
+   "Statement by the Minister for Defence on the Conclusion of UNIFIL’s Mandate",
+   "31 December 2026;",
+   "Department of Defence;",
+   "Press release",
+   "Minister Butler reflects on momentum for mental health as legislative reform and record investment paves way for significant expansion of services in 2027",
+   "31 December 2026;",
+   "Department of Health;",
+   "Press release",
    "Minister Naughton highlights progress in tackling educational disadvantage and easing costs for families",
    "31 December 2026;",
    "Department of Education and Youth;",
@@ -5164,19 +5181,6 @@
    "Formal conclusion of Irish EU Presidency marked by Minister Thomas Byrne",
    "31 December 2026;",
    "Department of Foreign Affairs and Trade;",
-   "Press release",
-   "Almost 72,000 households supported by Help to Buy Scheme – Tánaiste and Minister Browne",
-   "30 December 2026;",
-   "Department of Finance;",
-   "Department of Housing, Local Government and Heritage;",
-   "Press release",
-   "Taoiseach publishes two new reports highlighting progress on disability issues and investment in Budget 2027",
-   "30 December 2026;",
-   "Department of the Taoiseach;",
-   "Press release",
-   "Minister McEntee highlights Ireland's achievements on European security and defence during EU Presidency",
-   "30 December 2026;",
-   "Department of Defence;",
    "Press release",
    "Filters",
    "Categories",
@@ -5376,7 +5380,7 @@
    "Clear filters",
    "Apply filters"
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "jp-isa-press": {
   "fp": "28446b32d4777aa0a8bfb2f05923caa1da3fbc425d3e165096d7e8f50cf9701f",
@@ -5529,7 +5533,7 @@
    "に掲載しております。",
    "ページトップ"
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "jp-jasso": {
   "fp": "4a6288fefd391f03b420d1fc814a34c23bdd014a4ef5355d3b8a2ab83fff254d",
@@ -5604,7 +5608,7 @@
    "View all",
    "Search"
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "us-sits": {
   "fp": "048487b445e04d80506e00b65a9b42163160fe8ff8c3500c099df10f9139670c",
@@ -5830,7 +5834,7 @@
    "for information about upcoming SEVIS releases.",
    "Guidance documents help the public understand how U.S. Immigration and Customs Enforcement (ICE) administers its statutory and regulatory authorities. In general, guidance documents lack the force and effect of law, except as authorized by law or as incorporated into a contract."
   ],
-  "checked": "2026-12-31T09:57:13.971383+00:00"
+  "checked": "2026-12-31T19:13:14.018961+00:00"
  },
  "de-daad-news": {
   "fp": "2ad10e2f419089d7f1bb9c4e95b2fe8aa8aa0d5aae75ef01bd2484d133e827aa",
