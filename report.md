@@ -1,24 +1,88 @@
-# Official-source scan, 31 December 2026 19:13 UTC
+# Official-source scan, 01 January 2027 01:44 UTC
 
-20 of 35 sources checked. 2 possible change(s). 15 source(s) unreachable.
+24 of 35 sources checked. 6 possible change(s). 11 source(s) unreachable.
+
+## United States: White House: presidential actions
+Source: https://www.whitehouse.gov/presidential-actions/
++ Investigation and Enforcement of the Communist Control Act Against Persons and Organizations Involved with the Communist Cuban Regime
++ December 31, 2026
++ Strengthening Actions Taken to Adjust Imports of Automobiles and Their Parts into the United States
++ December 31, 2026
++ Further Strengthening American Automotive Manufacturing and Adjusting Imports of Automobiles and Automobile Parts into the United States
++ December 31, 2026
+- ADJUSTING IMPORTS OF ANTHRACITE COAL INTO THE UNITED STATES
+- December 21, 2026
+- Doral Declaration
+- December 15, 2026
+- The Trump Route for International Peace and Prosperity Accords Declaration
+- December 15, 2026
 
 ## Netherlands: IND: required amounts
 Source: https://ind.nl/en/required-amounts-income-requirements
-+ Required amount 2027
-+ $ 704
-- $ 690
++ These required amounts are valid from 1 January 2027 up to and including 30 June 2027.
++ €2.385,00
++ €2.575,80
++ These required amounts are valid from 1 January 2027 up to and including 30 June 2027.
++ €2.385,00
++ €2.575,80
++ €2.385,00
++ €2.575,80
++ €1.669,50
++ €1.803,06
++ Study amounts 2027
++ These amounts are valid from 1 January 2027 up to and including 31 December 2027.
+- These required amounts are valid from 1 July 2026 up to and including 31 December 2026.
+- €2.337,00
+- €2.523,96
+- These required amounts are valid from 1 July 2026 up to and including 31 December 2026.
+- €2.337,00
+- €2.523,96
+- €2.337,00
+- €2.523,96
+- €1.635,90
+- €1.766,77
+- Study amounts 2026
+- These amounts are valid from 1 January 2026 up to and including 31 December 2026.
+
+## Denmark: SIRI: higher education residence permit
+Source: https://nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-Education/
++ DKK 2,710,-
++ DKK 2,710,-
++ 01-01-2027
++ New fee rates for SIRI's case areas
+- DKK 3,060,-
+- DKK 3,060,-
+- 02-07-2026
+- SIRI's case processing times for 2 half of 2026 are updated
+
+## Sweden: Swedish Migration Agency: higher education studies
+Source: https://www.migrationsverket.se/en/you-want-to-apply/study/higher-education
++ at least SEK 10,728 per month, if you applied in 2027
++ at least SEK 10,656 per month, if you applied in 2026.
++ SEK 2,980 per month for free food and SEK 4,768 per month for free housing, if you applied in 2027
++ SEK 2,960 per month for free food and SEK 4,736 per month for free housing, if you applied in 2026.
++ SEK 4,470 per month for a spouse or cohabiting partner
++ SEK 2,682 per month for each child.
+- at least SEK 10,656 per month, if you applied in 2026
+- at least SEK 10,584 per month, if you applied in 2025.
+- SEK 2,960 per month for free food and SEK 4,736 per month for free housing, if you applied in 2026
+- SEK 2,940 per month for free food and SEK 4,704 per month for free housing, if you applied in 2025.
+- SEK 4,440 per month for a spouse or cohabiting partner
+- SEK 2,664 per month for each child.
+
+## South Korea: Korean government: student visa money to show
+Source: https://www.korea.kr/news/policyNewsView.do?newsId=148916751
+- 혼인신고 부부에게 혼인지원금 100만 원 드려요!
 
 ## Ireland: Department of Justice: press releases
 Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Taoiseach Micheál Martin holds phone call with President Zelenskyy of Ukraine
-+ Statement by the Minister for Defence on the Conclusion of UNIFIL’s Mandate
-+ Minister Butler reflects on momentum for mental health as legislative reform and record investment paves way for significant expansion of services in 2027
-- Almost 72,000 households supported by Help to Buy Scheme – Tánaiste and Minister Browne
-- 30 December 2026;
-- Taoiseach publishes two new reports highlighting progress on disability issues and investment in Budget 2027
-- 30 December 2026;
-- Minister McEntee highlights Ireland's achievements on European security and defence during EU Presidency
-- 30 December 2026;
++ Minister McEntee highlights landmark year for Passport Service in 2026
++ 1 January 2027;
++ Minister Dara Calleary announces over €1 billion in new Social Protection increases commencing today
++ 1 January 2027;
++ Department of Social Protection;
+- Workers to keep more of what they earn as Budget tax cuts take effect tomorrow – Tánaiste
+- Formal conclusion of Irish EU Presidency marked by Minister Thomas Byrne
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
@@ -26,15 +90,11 @@ Source: https://www.gov.ie/en/department-of-justice/press-releases/
 - Irish Immigration Service: student finances (https://www.irishimmigration.ie/information-on-student-finances/): HTTPError: HTTP Error 403: Forbidden
 - Study Australia: visa charges (https://www.studyaustralia.gov.au/en/tools-and-resources/news/student-visa-application-charge-increase): HTTPError: HTTP Error 404: Not Found
 - Austrian government: reference rate for means of subsistence (https://www.migration.gv.at/en/service/): HTTPError: HTTP Error 403: Forbidden
-- SIRI: higher education residence permit (https://nyidanmark.dk/en-GB/You-want-to-apply/Study/Higher-Education/): URLError: <urlopen error timed out>
-- SIRI: work permits for students (https://nyidanmark.dk/en-GB/Words-and-concepts/SIRI/Work-permits-for-students-in-higher-educational-programmes): URLError: <urlopen error timed out>
-- Korean government: student visa money to show (https://www.korea.kr/news/policyNewsView.do?newsId=148916751): URLError: <urlopen error timed out>
-- Ministry of Justice: job-seeker visa (D-10) (https://www.immigration.go.kr/bbs/moj/189/601114/artclView.do): URLError: <urlopen error timed out>
 - State Secretariat for Migration (SEM): press releases (https://www.sem.admin.ch/sem/en/home/sem/medien.html): HTTPError: HTTP Error 404: Not Found
 - State Secretariat for Migration (SEM): entry, residence and working (https://www.sem.admin.ch/sem/en/home/themen.html): HTTPError: HTTP Error 404: Not Found
 - Campus France: news (covers Bienvenue en France label updates) (https://www.campusfrance.org/en/actu): HTTPError: HTTP Error 404: Not Found
 - Department of Home Affairs: newsroom (https://www.homeaffairs.gov.au/news-media): HTTPError: HTTP Error 403: Forbidden
-- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): URLError: <urlopen error timed out>
+- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): HTTPError: HTTP Error 403: Forbidden
 - Migrationsverket: news archive (https://www.migrationsverket.se/English/About-the-Migration-Agency/Press-and-news/News-archive.html): HTTPError: HTTP Error 404: 
 
 Verify each change on the official page before updating the comparator.
