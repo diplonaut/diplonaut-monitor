@@ -1,12 +1,6 @@
-# Official-source scan, 01 January 2027 19:12 UTC
+# Official-source scan, 02 January 2027 01:45 UTC
 
-24 of 35 sources checked. 1 possible change(s). 11 source(s) unreachable.
-
-## Ireland: Department of Justice: press releases
-Source: https://www.gov.ie/en/department-of-justice/press-releases/
-+ Minister McEntee highlights support for Irish citizens abroad in Consular Assistance Overview for 2026
-- VAT reduction on livestock vaccines and expanded accelerated capital allowance for farm safety equipment to take effect from January – Tánaiste and Minister Heydon
-- Department of Agriculture, Food and the Marine;
+25 of 35 sources checked. 0 possible change(s). 10 source(s) unreachable.
 
 ## Sources that could not be checked
 - State Department: visa news (https://travel.state.gov/content/travel/en/News/visas-news.html): HTTPError: HTTP Error 403: Forbidden
@@ -18,7 +12,6 @@ Source: https://www.gov.ie/en/department-of-justice/press-releases/
 - State Secretariat for Migration (SEM): entry, residence and working (https://www.sem.admin.ch/sem/en/home/themen.html): HTTPError: HTTP Error 404: Not Found
 - Campus France: news (covers Bienvenue en France label updates) (https://www.campusfrance.org/en/actu): HTTPError: HTTP Error 404: Not Found
 - Department of Home Affairs: newsroom (https://www.homeaffairs.gov.au/news-media): HTTPError: HTTP Error 403: Forbidden
-- DAAD: newsroom (https://www.daad.de/en/deutschland-und-daad/newsroom/): HTTPError: HTTP Error 403: Forbidden
 - Migrationsverket: news archive (https://www.migrationsverket.se/English/About-the-Migration-Agency/Press-and-news/News-archive.html): HTTPError: HTTP Error 404: 
 
 Verify each change on the official page before updating the comparator.
